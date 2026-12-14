@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 126 - Count Digits and Letters (Python)</title>
+</head>
+<body>
+
+  <h1>126.Count Digits and Letters (Python)</h1>
+  <p>Simple Python Program to count letters and digits in a string.</p>
+
+  <h2>Code:</h2>
+  <pre>text = input("Enter a string: ")
+letters = sum(1 for ch in text if ch.isalpha())
+digits = sum(1 for ch in text if ch.isdigit())
+
+print("Letters =", letters)
+print("Digits =", digits)</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter a string: Lab102Room3
+Letters = 9
+Digits = 4</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

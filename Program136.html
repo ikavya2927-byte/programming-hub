@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 136 - Count Even Numbers in List (Python)</title>
+</head>
+<body>
+
+  <h1>136.Count Even Numbers in List (Python)</h1>
+  <p>Simple Python Program to count how many even numbers are in a list.</p>
+
+  <h2>Code:</h2>
+  <pre>nums = [int(x) for x in input("Enter numbers separated by space: ").split()]
+even_count = sum(1 for n in nums if n % 2 == 0)
+
+print("Even numbers count =", even_count)</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter numbers separated by space: 1 2 4 7 8 9
+Even numbers count = 3</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

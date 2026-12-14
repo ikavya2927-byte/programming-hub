@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 105 - Find Remainder Without % (C)</title>
+</head>
+<body>
+
+  <h1>105.Find Remainder Without % (C)</h1>
+  <p>Simple C Program to calculate remainder without using the modulo operator.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+int main() {
+    int dividend, divisor, remainder;
+
+    printf("Enter dividend and divisor: ");
+    scanf("%d %d", &amp;dividend, &amp;divisor);
+
+    if (divisor == 0) {
+        printf("Division by zero is not allowed.\n");
+        return 0;
+    }
+
+    remainder = dividend - (dividend / divisor) * divisor;
+    printf("Remainder = %d\n", remainder);
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter dividend and divisor: 17 5
+Remainder = 2</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

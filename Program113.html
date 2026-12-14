@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 113 - Search Element in Array (C)</title>
+</head>
+<body>
+
+  <h1>113.Search Element in Array (C)</h1>
+  <p>Simple C Program to check whether a given number exists in an array.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+int main() {
+    int n, target, pos = -1;
+
+    printf("Enter number of elements: ");
+    scanf("%d", &amp;n);
+
+    int arr[n];
+    printf("Enter %d elements: ", n);
+    for (int i = 0; i &lt; n; i++) {
+        scanf("%d", &amp;arr[i]);
+    }
+
+    printf("Enter element to find: ");
+    scanf("%d", &amp;target);
+
+    for (int i = 0; i &lt; n; i++) {
+        if (arr[i] == target) {
+            pos = i + 1;
+            break;
+        }
+    }
+
+    if (pos != -1) {
+        printf("Found at position %d\n", pos);
+    } else {
+        printf("Not found in array\n");
+    }
+
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter number of elements: 4
+Enter 4 elements: 15 25 35 45
+Enter element to find: 25
+Found at position 2</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>
