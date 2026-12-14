@@ -10,10 +10,20 @@
   <h1>Programming Hub</h1>
   <p>Select a program to view code and output:</p>
 
+  <div style="margin-bottom: 12px;">
+    <input
+      type="text"
+      id="searchBox"
+      onkeyup="filterPrograms()"
+      placeholder="Search by number or name (e.g., 1, Hello World, Factorial, 100)..."
+      style="width: 100%; max-width: 480px; padding: 10px 12px; font-size: 15px; border: 1px solid #cbd5e1; border-radius: 6px; box-sizing: border-box;"
+    />
+  </div>
+
   <div style="margin-bottom: 14px;">
-    <button type="button" onclick="filterByLang('')" style="padding: 6px 14px; margin-right: 6px; border: 1px solid #cbd5e1; cursor: pointer;">All</button>
-    <button type="button" onclick="filterByLang('(C)')" style="padding: 6px 14px; margin-right: 6px; border: 1px solid #cbd5e1; cursor: pointer;">C</button>
-    <button type="button" onclick="filterByLang('(Python)')" style="padding: 6px 14px; margin-right: 6px; border: 1px solid #cbd5e1; cursor: pointer;">Python</button>
+    <button type="button" onclick="setLangFilter('')" style="padding: 6px 14px; margin-right: 6px; border: 1px solid #cbd5e1; cursor: pointer;">All</button>
+    <button type="button" onclick="setLangFilter('(C)')" style="padding: 6px 14px; margin-right: 6px; border: 1px solid #cbd5e1; cursor: pointer;">C</button>
+    <button type="button" onclick="setLangFilter('(Python)')" style="padding: 6px 14px; border: 1px solid #cbd5e1; cursor: pointer;">Python</button>
   </div>
 
   <ul id="programList">
@@ -160,14 +170,23 @@
   </ul>
 
   <script>
-    function filterByLang(langTag) {
+    let currentLang = "";
+
+    function setLangFilter(langTag) {
+      currentLang = langTag;
+      filterPrograms();
+    }
+
+    function filterPrograms() {
+      const query = document.getElementById("searchBox").value.toLowerCase();
       const items = document.querySelectorAll("#programList li");
+
       items.forEach((li) => {
-        if (!langTag || li.textContent.includes(langTag)) {
-          li.style.display = "";
-        } else {
-          li.style.display = "none";
-        }
+        const text = li.textContent;
+        const matchesLang = !currentLang || text.includes(currentLang);
+        const matchesSearch = !query || text.toLowerCase().includes(query);
+
+        li.style.display = matchesLang && matchesSearch ? "" : "none";
       });
     }
   </script>
