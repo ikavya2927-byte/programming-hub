@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 138 - Check Prime Between Two Numbers (Python)</title>
+</head>
+<body>
+
+  <h1>138.Check Prime Between Two Numbers (Python)</h1>
+  <p>Simple Python Program to print all prime numbers between a start and end number.</p>
+
+  <h2>Code:</h2>
+  <pre>start = int(input("Enter start number: "))
+end = int(input("Enter end number: "))
+
+for num in range(max(2, start), end + 1):
+    for d in range(2, int(num ** 0.5) + 1):
+        if num % d == 0:
+            break
+    else:
+        print(num, end=" ")
+print()</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter start number: 10
+Enter end number: 20
+11 13 17 19</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

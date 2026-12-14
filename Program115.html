@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 115 - Print Diagonal Elements of Matrix (C)</title>
+</head>
+<body>
+
+  <h1>115.Print Diagonal Elements of Matrix (C)</h1>
+  <p>Simple C Program to print the main diagonal elements of a square matrix.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+int main() {
+    int n;
+
+    printf("Enter size of square matrix: ");
+    scanf("%d", &amp;n);
+
+    int mat[n][n];
+    printf("Enter matrix elements:\n");
+    for (int i = 0; i &lt; n; i++) {
+        for (int j = 0; j &lt; n; j++) {
+            scanf("%d", &amp;mat[i][j]);
+        }
+    }
+
+    printf("Main diagonal elements: ");
+    for (int i = 0; i &lt; n; i++) {
+        printf("%d ", mat[i][i]);
+    }
+    printf("\n");
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter size of square matrix: 3
+Enter matrix elements:
+1 2 3
+4 5 6
+7 8 9
+Main diagonal elements: 1 5 9</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

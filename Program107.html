@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 107 - Print Star Pyramid (C)</title>
+</head>
+<body>
+
+  <h1>107.Print Star Pyramid (C)</h1>
+  <p>Simple C Program to print a star pyramid of height rows.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+int main() {
+    int rows;
+
+    printf("Enter number of rows: ");
+    scanf("%d", &amp;rows);
+
+    for (int i = 1; i &lt;= rows; i++) {
+        for (int s = 1; s &lt;= rows - i; s++) {
+            printf(" ");
+        }
+        for (int star = 1; star &lt;= 2 * i - 1; star++) {
+            printf("*");
+        }
+        printf("\n");
+    }
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter number of rows: 4
+   *
+  ***
+ *****
+*******</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

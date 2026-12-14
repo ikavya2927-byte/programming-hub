@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 139 - Count Lines or Newlines in Input (C)</title>
+</head>
+<body>
+
+  <h1>139.Count Lines or Newlines in Input (C)</h1>
+  <p>Simple C Program to count newline characters in a given text string.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+int main() {
+    char text[] = "Line 1\nLine 2\nLine 3\n";
+    int newlines = 0;
+
+    for (int i = 0; text[i] != '\0'; i++) {
+        if (text[i] == '\n') {
+            newlines++;
+        }
+    }
+
+    printf("Total newline characters = %d\n", newlines);
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Total newline characters = 3</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

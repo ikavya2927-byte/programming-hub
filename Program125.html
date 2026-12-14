@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 125 - Find Largest Element Using Pointer (C)</title>
+</head>
+<body>
+
+  <h1>125.Find Largest Element Using Pointer (C)</h1>
+  <p>Simple C Program to find the largest element in an array using a pointer.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+int main() {
+    int n;
+
+    printf("Enter number of elements: ");
+    scanf("%d", &amp;n);
+
+    int arr[n];
+    printf("Enter %d elements: ", n);
+    for (int i = 0; i &lt; n; i++) {
+        scanf("%d", &amp;arr[i]);
+    }
+
+    int *ptr = arr;
+    int maxVal = *ptr;
+    for (int i = 1; i &lt; n; i++) {
+        if (*(ptr + i) &gt; maxVal) {
+            maxVal = *(ptr + i);
+        }
+    }
+
+    printf("Largest element = %d\n", maxVal);
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter number of elements: 4
+Enter 4 elements: 18 52 7 39
+Largest element = 52</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 135 - Swap Two Numbers Using Pointer (C)</title>
+</head>
+<body>
+
+  <h1>135.Swap Two Numbers Using Pointer (C)</h1>
+  <p>Simple C Program to swap two integers using pointers and a function.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+void swap(int *x, int *y) {
+    int temp = *x;
+    *x = *y;
+    *y = temp;
+}
+
+int main() {
+    int a, b;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &amp;a, &amp;b);
+
+    swap(&amp;a, &amp;b);
+    printf("After swap: a = %d, b = %d\n", a, b);
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter two integers: 5 9
+After swap: a = 9, b = 5</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

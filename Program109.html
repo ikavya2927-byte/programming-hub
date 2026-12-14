@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 109 - Sum of Even Numbers 1 to N (C)</title>
+</head>
+<body>
+
+  <h1>109.Sum of Even Numbers 1 to N (C)</h1>
+  <p>Simple C Program to calculate the sum of even numbers from 1 to N.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+int main() {
+    int n, sum = 0;
+
+    printf("Enter N: ");
+    scanf("%d", &amp;n);
+
+    for (int i = 2; i &lt;= n; i += 2) {
+        sum += i;
+    }
+
+    printf("Sum of even numbers = %d\n", sum);
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter N: 10
+Sum of even numbers = 30</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

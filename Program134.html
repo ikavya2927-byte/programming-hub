@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 134 - Find Second Largest Without Sort (Python)</title>
+</head>
+<body>
+
+  <h1>134.Find Second Largest Without Sort (Python)</h1>
+  <p>Simple Python Program to find the second largest element without sorting the list.</p>
+
+  <h2>Code:</h2>
+  <pre>nums = [int(x) for x in input("Enter numbers separated by space: ").split()]
+first = second = None
+
+for n in nums:
+    if first is None or n &gt; first:
+        if n != first:
+            second = first
+            first = n
+    elif n != first and (second is None or n &gt; second):
+        second = n
+
+if second is not None:
+    print("Second largest =", second)
+else:
+    print("No second largest element")</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter numbers separated by space: 12 45 7 45 30
+Second largest = 30</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

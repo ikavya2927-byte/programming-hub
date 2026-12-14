@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 123 - Count Consonants in String (C)</title>
+</head>
+<body>
+
+  <h1>123.Count Consonants in String (C)</h1>
+  <p>Simple C Program to count the number of consonants in a string.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+#include &lt;ctype.h&gt;
+
+int main() {
+    char str[200];
+    int consonants = 0;
+
+    printf("Enter a string: ");
+    fgets(str, sizeof(str), stdin);
+
+    for (int i = 0; str[i] != '\0'; i++) {
+        if (isalpha((unsigned char)str[i])) {
+            char ch = tolower((unsigned char)str[i]);
+            if (ch != 'a' &amp;&amp; ch != 'e' &amp;&amp; ch != 'i' &amp;&amp; ch != 'o' &amp;&amp; ch != 'u') {
+                consonants++;
+            }
+        }
+    }
+
+    printf("Number of consonants = %d\n", consonants);
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter a string: Mangalore
+Number of consonants = 5</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

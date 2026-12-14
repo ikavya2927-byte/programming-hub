@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 121 - Check Armstrong Number in Range (C)</title>
+</head>
+<body>
+
+  <h1>121.Check Armstrong Number in Range (C)</h1>
+  <p>Simple C Program to print all Armstrong numbers from 1 up to N.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+int power(int base, int exp) {
+    int p = 1;
+    for (int i = 0; i &lt; exp; i++) {
+        p *= base;
+    }
+    return p;
+}
+
+int main() {
+    int n;
+
+    printf("Enter upper limit N: ");
+    scanf("%d", &amp;n);
+
+    for (int num = 1; num &lt;= n; num++) {
+        int temp = num, digits = 0, sum = 0;
+        while (temp &gt; 0) {
+            digits++;
+            temp /= 10;
+        }
+        temp = num;
+        while (temp &gt; 0) {
+            int rem = temp % 10;
+            sum += power(rem, digits);
+            temp /= 10;
+        }
+        if (sum == num) {
+            printf("%d ", num);
+        }
+    }
+    printf("\n");
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter upper limit N: 500
+1 2 3 4 5 6 7 8 9 153 370 371 407</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

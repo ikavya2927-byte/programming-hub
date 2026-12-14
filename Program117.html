@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 117 - Convert String to Uppercase (C)</title>
+</head>
+<body>
+
+  <h1>117.Convert String to Uppercase (C)</h1>
+  <p>Simple C Program to convert lowercase letters in a string to uppercase.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+#include &lt;ctype.h&gt;
+
+int main() {
+    char str[200];
+
+    printf("Enter a string: ");
+    fgets(str, sizeof(str), stdin);
+
+    for (int i = 0; str[i] != '\0'; i++) {
+        str[i] = (char)toupper((unsigned char)str[i]);
+    }
+
+    printf("Uppercase: %s", str);
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter a string: hello world
+Uppercase: HELLO WORLD</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>
