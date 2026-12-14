@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 57 - Simple Interest Calculator (C)</title>
+</head>
+<body>
+
+  <h1>57.Simple Interest Calculator (C)</h1>
+  <p>Simple C Program to calculate Simple Interest using SI = (P * R * T) / 100.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+int main() {
+    float principal, rate, time, si;
+
+    printf("Enter Principal, Rate, and Time: ");
+    scanf("%f %f %f", &amp;principal, &amp;rate, &amp;time);
+
+    si = (principal * rate * time) / 100.0f;
+
+    printf("Simple Interest = %.2f\n", si);
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter Principal, Rate, and Time: 10000 5 2
+Simple Interest = 1000.00</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 6 - Armstrong Number (Python)</title>
+</head>
+<body>
+
+  <h1>6.Armstrong Number (Python)</h1>
+  <p>Simple Python Program to check whether a given number is an Armstrong number.</p>
+
+  <h2>Code:</h2>
+  <pre>num = int(input("Enter a number: "))
+order = len(str(num))
+total = 0
+temp = num
+
+while temp > 0:
+    digit = temp % 10
+    total += digit ** order
+    temp //= 10
+
+if num == total:
+    print(num, "is an Armstrong Number")
+else:
+    print(num, "is not an Armstrong Number")</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter a number: 153
+153 is an Armstrong Number</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

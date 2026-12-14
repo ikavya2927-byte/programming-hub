@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 18 - Find Second Largest Number (Python)</title>
+</head>
+<body>
+
+  <h1>18.Find Second Largest Number (Python)</h1>
+  <p>Simple Python Program to find the second largest number in a list.</p>
+
+  <h2>Code:</h2>
+  <pre>nums = [int(x) for x in input("Enter numbers separated by space: ").split()]
+unique_nums = sorted(set(nums), reverse=True)
+
+if len(unique_nums) &gt;= 2:
+    print("Second largest number =", unique_nums[1])
+else:
+    print("At least two distinct numbers are required")</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter numbers separated by space: 10 45 23 45 8
+Second largest number = 23</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

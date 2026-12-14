@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 36 - Find Common Elements in Lists (Python)</title>
+</head>
+<body>
+
+  <h1>36.Find Common Elements in Lists (Python)</h1>
+  <p>Simple Python Program to find common elements between two lists.</p>
+
+  <h2>Code:</h2>
+  <pre>list1 = input("Enter first list elements: ").split()
+list2 = input("Enter second list elements: ").split()
+
+common = []
+for item in list1:
+    if item in list2 and item not in common:
+        common.append(item)
+
+print("Common elements:", common)</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter first list elements: 10 20 30 40
+Enter second list elements: 30 40 50 60
+Common elements: ['30', '40']</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

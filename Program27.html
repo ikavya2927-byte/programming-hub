@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 27 - String Length Without strlen (C)</title>
+</head>
+<body>
+
+  <h1>27.String Length Without strlen (C)</h1>
+  <p>Simple C Program to find the length of a string without using strlen().</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+int main() {
+    char str[200];
+    int length = 0;
+
+    printf("Enter a string: ");
+    fgets(str, sizeof(str), stdin);
+
+    while (str[length] != '\0' &amp;&amp; str[length] != '\n') {
+        length++;
+    }
+
+    printf("String length = %d\n", length);
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter a string: Kudla
+String length = 5</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

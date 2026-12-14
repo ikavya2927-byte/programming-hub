@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>3. Factorial (C)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body style="font-family: Arial; background-color: #f4f4f9; padding: 20px;">
+
+  <h1>3. Factorial of a Number (C)</h1>
+  <p>Simple C program to find the factorial of a positive integer.</p>
+
+  <h3>Code:</h3>
+  <pre style="background-color: #222; color: #fff; padding: 15px;">
+#include &lt;stdio.h&gt;
+
+int main() {
+    int n, i;
+    long long fact = 1;
+
+    printf("Enter a number: ");
+    scanf("%d", &amp;n);
+
+    for (i = 1; i &lt;= n; i++) {
+        fact = fact * i;
+    }
+
+    printf("Factorial = %lld\n", fact);
+    return 0;
+}
+  </pre>
+
+  <h3>Output:</h3>
+  <p>Enter a number: 5<br>Factorial = 120</p>
+
+  <br>
+  <a href="index.html">Back to Home</a>
+
+</body>
+</html>

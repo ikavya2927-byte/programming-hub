@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 31 - Fibonacci Using Recursion (C)</title>
+</head>
+<body>
+
+  <h1>31.Fibonacci Using Recursion (C)</h1>
+  <p>Simple C Program to print Fibonacci series up to n terms using recursion.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+int fib(int n) {
+    if (n == 0) return 0;
+    if (n == 1) return 1;
+    return fib(n - 1) + fib(n - 2);
+}
+
+int main() {
+    int n;
+
+    printf("Enter number of terms: ");
+    scanf("%d", &amp;n);
+
+    for (int i = 0; i &lt; n; i++) {
+        printf("%d ", fib(i));
+    }
+    printf("\n");
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter number of terms: 6
+0 1 1 2 3 5</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

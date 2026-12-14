@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 82 - Find Factorial of Number (Python)</title>
+</head>
+<body>
+
+  <h1>82.Find Factorial of Number (Python)</h1>
+  <p>Simple Python Program to compute the factorial of a non-negative integer.</p>
+
+  <h2>Code:</h2>
+  <pre>n = int(input("Enter a non-negative integer: "))
+
+if n &lt; 0:
+    print("Factorial is not defined for negative numbers")
+else:
+    result = 1
+    for i in range(2, n + 1):
+        result *= i
+    print("Factorial =", result)</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter a non-negative integer: 4
+Factorial = 24</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

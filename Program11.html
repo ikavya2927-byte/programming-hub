@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 11 - Count Vowels in String (C)</title>
+</head>
+<body>
+
+  <h1>11.Count Vowels in String (C)</h1>
+  <p>Simple C Program to count the number of vowels in a given string.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+#include &lt;ctype.h&gt;
+
+int main() {
+    char str[200];
+    int vowels = 0;
+
+    printf("Enter a string: ");
+    fgets(str, sizeof(str), stdin);
+
+    for (int i = 0; str[i] != '\0'; i++) {
+        char ch = tolower((unsigned char)str[i]);
+        if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') {
+            vowels++;
+        }
+    }
+
+    printf("Number of vowels = %d\n", vowels);
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter a string: Mangalore
+Number of vowels = 4</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

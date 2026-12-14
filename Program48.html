@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 48 - Reverse a Number (Python)</title>
+</head>
+<body>
+
+  <h1>48.Reverse a Number (Python)</h1>
+  <p>Simple Python Program to reverse the digits of an integer.</p>
+
+  <h2>Code:</h2>
+  <pre>num = int(input("Enter an integer: "))
+sign = -1 if num &lt; 0 else 1
+n = abs(num)
+rev = 0
+
+while n &gt; 0:
+    rev = rev * 10 + (n % 10)
+    n //= 10
+
+print("Reversed number =", sign * rev)</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter an integer: 1234
+Reversed number = 4321</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

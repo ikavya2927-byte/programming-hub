@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 47 - Sum of Digits of Number (C)</title>
+</head>
+<body>
+
+  <h1>47.Sum of Digits of Number (C)</h1>
+  <p>Simple C Program to calculate the sum of digits of an integer.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+int main() {
+    int n, temp, rem, sum = 0;
+
+    printf("Enter an integer: ");
+    scanf("%d", &amp;n);
+
+    temp = n &lt; 0 ? -n : n;
+    while (temp &gt; 0) {
+        rem = temp % 10;
+        sum += rem;
+        temp /= 10;
+    }
+
+    printf("Sum of digits = %d\n", sum);
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter an integer: 456
+Sum of digits = 15</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

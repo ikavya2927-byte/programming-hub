@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 55 - Check Vowel or Consonant (C)</title>
+</head>
+<body>
+
+  <h1>55.Check Vowel or Consonant (C)</h1>
+  <p>Simple C Program to check whether an alphabet is a vowel or consonant.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+#include &lt;ctype.h&gt;
+
+int main() {
+    char ch;
+
+    printf("Enter an alphabet: ");
+    scanf(" %c", &amp;ch);
+
+    if (!isalpha((unsigned char)ch)) {
+        printf("Not an alphabet\n");
+    } else {
+        char lower = tolower((unsigned char)ch);
+        if (lower == 'a' || lower == 'e' || lower == 'i' || lower == 'o' || lower == 'u') {
+            printf("%c is a Vowel\n", ch);
+        } else {
+            printf("%c is a Consonant\n", ch);
+        }
+    }
+
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter an alphabet: E
+E is a Vowel</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

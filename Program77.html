@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 77 - Check Prime Number (C)</title>
+</head>
+<body>
+
+  <h1>77.Check Prime Number (C)</h1>
+  <p>Simple C Program to check whether a given integer is prime.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+int main() {
+    int n, isPrime = 1;
+
+    printf("Enter an integer: ");
+    scanf("%d", &amp;n);
+
+    if (n &lt;= 1) {
+        isPrime = 0;
+    } else {
+        for (int i = 2; i * i &lt;= n; i++) {
+            if (n % i == 0) {
+                isPrime = 0;
+                break;
+            }
+        }
+    }
+
+    if (isPrime) {
+        printf("%d is a Prime Number\n", n);
+    } else {
+        printf("%d is not a Prime Number\n", n);
+    }
+
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter an integer: 13
+13 is a Prime Number</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 28 - Remove Duplicates From List (Python)</title>
+</head>
+<body>
+
+  <h1>28.Remove Duplicates From List (Python)</h1>
+  <p>Simple Python Program to remove duplicate elements while keeping order.</p>
+
+  <h2>Code:</h2>
+  <pre>items = input("Enter elements separated by space: ").split()
+unique_items = []
+
+for item in items:
+    if item not in unique_items:
+        unique_items.append(item)
+
+print("List without duplicates:", unique_items)</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter elements separated by space: 1 2 2 3 1 4
+List without duplicates: ['1', '2', '3', '4']</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

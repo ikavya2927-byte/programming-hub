@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 37 - Sort Array Ascending (C)</title>
+</head>
+<body>
+
+  <h1>37.Sort Array Ascending (C)</h1>
+  <p>Simple C Program to sort array elements in ascending order.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+int main() {
+    int n, temp;
+
+    printf("Enter number of elements: ");
+    scanf("%d", &amp;n);
+
+    int arr[n];
+    printf("Enter %d elements: ", n);
+    for (int i = 0; i &lt; n; i++) {
+        scanf("%d", &amp;arr[i]);
+    }
+
+    for (int i = 0; i &lt; n - 1; i++) {
+        for (int j = 0; j &lt; n - 1 - i; j++) {
+            if (arr[j] &gt; arr[j + 1]) {
+                temp = arr[j];
+                arr[j] = arr[j + 1];
+                arr[j + 1] = temp;
+            }
+        }
+    }
+
+    printf("Sorted array: ");
+    for (int i = 0; i &lt; n; i++) {
+        printf("%d ", arr[i]);
+    }
+    printf("\n");
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter number of elements: 4
+Enter 4 elements: 40 10 30 20
+Sorted array: 10 20 30 40</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

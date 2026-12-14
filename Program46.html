@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 46 - Check Prime Number (Python)</title>
+</head>
+<body>
+
+  <h1>46.Check Prime Number (Python)</h1>
+  <p>Simple Python Program to check whether a given number is prime.</p>
+
+  <h2>Code:</h2>
+  <pre>num = int(input("Enter a number: "))
+
+if num &lt;= 1:
+    print(num, "is not a Prime Number")
+else:
+    is_prime = True
+    for i in range(2, int(num ** 0.5) + 1):
+        if num % i == 0:
+            is_prime = False
+            break
+    if is_prime:
+        print(num, "is a Prime Number")
+    else:
+        print(num, "is not a Prime Number")</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter a number: 17
+17 is a Prime Number</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

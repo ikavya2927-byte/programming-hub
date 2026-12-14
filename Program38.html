@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 38 - Check Harshad Number (Python)</title>
+</head>
+<body>
+
+  <h1>38.Check Harshad Number (Python)</h1>
+  <p>Simple Python Program to check whether a number is divisible by the sum of its digits.</p>
+
+  <h2>Code:</h2>
+  <pre>num = int(input("Enter a positive integer: "))
+digit_sum = sum(int(d) for d in str(abs(num)))
+
+if digit_sum != 0 and num % digit_sum == 0:
+    print(num, "is a Harshad Number")
+else:
+    print(num, "is not a Harshad Number")</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter a positive integer: 18
+18 is a Harshad Number</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

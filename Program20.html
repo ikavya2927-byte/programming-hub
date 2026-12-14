@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 20 - Decimal to Binary Conversion (Python)</title>
+</head>
+<body>
+
+  <h1>20.Decimal to Binary Conversion (Python)</h1>
+  <p>Simple Python Program to convert a decimal number into binary.</p>
+
+  <h2>Code:</h2>
+  <pre>num = int(input("Enter a decimal number: "))
+
+if num == 0:
+    binary = "0"
+else:
+    n = abs(num)
+    binary = ""
+    while n &gt; 0:
+        binary = str(n % 2) + binary
+        n //= 2
+    if num &lt; 0:
+        binary = "-" + binary
+
+print("Binary =", binary)</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter a decimal number: 13
+Binary = 1101</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 52 - GCD of Two Numbers (Python)</title>
+</head>
+<body>
+
+  <h1>52.GCD of Two Numbers (Python)</h1>
+  <p>Simple Python Program to find the Greatest Common Divisor (GCD) of two integers.</p>
+
+  <h2>Code:</h2>
+  <pre>a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+while b != 0:
+    a, b = b, a % b
+
+print("GCD =", abs(a))</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter first number: 24
+Enter second number: 36
+GCD = 12</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

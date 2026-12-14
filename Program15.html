@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 15 - Matrix Addition (C)</title>
+</head>
+<body>
+
+  <h1>15.Matrix Addition (C)</h1>
+  <p>Simple C Program to add two matrices of size rows x cols.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+int main() {
+    int rows, cols;
+
+    printf("Enter rows and columns: ");
+    scanf("%d %d", &amp;rows, &amp;cols);
+
+    int a[rows][cols], b[rows][cols], sum[rows][cols];
+
+    printf("Enter elements of Matrix A:\n");
+    for (int i = 0; i &lt; rows; i++) {
+        for (int j = 0; j &lt; cols; j++) {
+            scanf("%d", &amp;a[i][j]);
+        }
+    }
+
+    printf("Enter elements of Matrix B:\n");
+    for (int i = 0; i &lt; rows; i++) {
+        for (int j = 0; j &lt; cols; j++) {
+            scanf("%d", &amp;b[i][j]);
+            sum[i][j] = a[i][j] + b[i][j];
+        }
+    }
+
+    printf("Sum of matrices:\n");
+    for (int i = 0; i &lt; rows; i++) {
+        for (int j = 0; j &lt; cols; j++) {
+            printf("%d ", sum[i][j]);
+        }
+        printf("\n");
+    }
+
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter rows and columns: 2 2
+Enter elements of Matrix A:
+1 2
+3 4
+Enter elements of Matrix B:
+5 6
+7 8
+Sum of matrices:
+6 8
+10 12</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

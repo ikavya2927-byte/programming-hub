@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 83 - Check Palindrome String (C)</title>
+</head>
+<body>
+
+  <h1>83.Check Palindrome String (C)</h1>
+  <p>Simple C Program to check whether a word is a palindrome.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main() {
+    char str[100];
+    int isPal = 1;
+
+    printf("Enter a single word: ");
+    scanf("%99s", str);
+
+    int len = (int)strlen(str);
+    for (int i = 0; i &lt; len / 2; i++) {
+        if (str[i] != str[len - 1 - i]) {
+            isPal = 0;
+            break;
+        }
+    }
+
+    if (isPal) {
+        printf("%s is a Palindrome\n", str);
+    } else {
+        printf("%s is not a Palindrome\n", str);
+    }
+
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter a single word: level
+level is a Palindrome</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

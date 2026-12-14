@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 93 - Find Power Without pow() (C)</title>
+</head>
+<body>
+
+  <h1>93.Find Power Without pow() (C)</h1>
+  <p>Simple C Program to calculate base raised to a non-negative power using a loop.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+int main() {
+    int base, exp;
+    long long result = 1;
+
+    printf("Enter base and non-negative exponent: ");
+    scanf("%d %d", &amp;base, &amp;exp);
+
+    for (int i = 0; i &lt; exp; i++) {
+        result *= base;
+    }
+
+    printf("Result = %lld\n", result);
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter base and non-negative exponent: 3 4
+Result = 81</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

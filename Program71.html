@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 71 - Check Armstrong Number (C)</title>
+</head>
+<body>
+
+  <h1>71.Check Armstrong Number (C)</h1>
+  <p>Simple C Program to check whether a number equals the sum of its digits raised to the digit count.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+int power(int base, int exp) {
+    int p = 1;
+    for (int i = 0; i &lt; exp; i++) {
+        p *= base;
+    }
+    return p;
+}
+
+int main() {
+    int n, temp, digits = 0, rem, sum = 0;
+
+    printf("Enter a positive integer: ");
+    scanf("%d", &amp;n);
+
+    temp = n;
+    while (temp &gt; 0) {
+        digits++;
+        temp /= 10;
+    }
+
+    temp = n;
+    while (temp &gt; 0) {
+        rem = temp % 10;
+        sum += power(rem, digits);
+        temp /= 10;
+    }
+
+    if (n &gt; 0 &amp;&amp; sum == n) {
+        printf("%d is an Armstrong Number\n", n);
+    } else {
+        printf("%d is not an Armstrong Number\n", n);
+    }
+
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter a positive integer: 9474
+9474 is an Armstrong Number</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 53 - Swap Two Numbers Without Temp (C)</title>
+</head>
+<body>
+
+  <h1>53.Swap Two Numbers Without Temp (C)</h1>
+  <p>Simple C Program to swap two numbers without using a temporary variable.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+int main() {
+    int a, b;
+
+    printf("Enter two numbers: ");
+    scanf("%d %d", &amp;a, &amp;b);
+
+    a = a + b;
+    b = a - b;
+    a = a - b;
+
+    printf("After swapping: a = %d, b = %d\n", a, b);
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter two numbers: 8 15
+After swapping: a = 15, b = 8</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

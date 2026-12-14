@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 95 - Check Leap Year Year (C)</title>
+</head>
+<body>
+
+  <h1>95.Check Leap Year Year (C)</h1>
+  <p>Simple C Program to check whether a given year is a leap year.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+int main() {
+    int year;
+
+    printf("Enter a year: ");
+    scanf("%d", &amp;year);
+
+    if ((year % 400 == 0) || (year % 4 == 0 &amp;&amp; year % 100 != 0)) {
+        printf("%d is a Leap Year\n", year);
+    } else {
+        printf("%d is not a Leap Year\n", year);
+    }
+
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter a year: 2000
+2000 is a Leap Year</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

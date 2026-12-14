@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Programming Hub</title>
+</head>
+<body style="font-family: Arial, sans-serif; background-color: #f4f4f9; padding: 20px;">
+
+  <h1>My Programming App</h1>
+  <p>Graduate Students Easy Coding Programs:</p>
+
+  <input type="text" id="searchBox" placeholder="Search Program..." onkeyup="filterPrograms()" style="width: 100%; padding: 10px; margin-bottom: 14px; font-size: 15px; border: 1px solid #cbd5e1; border-radius: 6px; outline: none;">
+
+  <div style="margin-bottom: 14px;">
+    <button type="button" onclick="filterByLang('')" style="padding: 6px 14px; margin-right: 6px; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff; cursor: pointer;">All</button>
+    <button type="button" onclick="filterByLang('(C)')" style="padding: 6px 14px; margin-right: 6px; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff; cursor: pointer;">C</button>
+    <button type="button" onclick="filterByLang('(Python)')" style="padding: 6px 14px; margin-right: 6px; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff; cursor: pointer;">Python</button>
+  </div>
+
+  <ul>
+    <li><a href="program1.html">1.Hello World Program (C)</a></li>
+    <li><a href="program2.html">2.Even or Odd Program (Python)</a></li>
+    <li><a href="program3.html">3.Factorial Program (C)</a></li>
+    <li><a href="program4.html">4.Fibonacci Series (Python)</a></li>
+    <li><a href="program5.html">5.Prime Number Check (C)</a></li>
+    <li><a href="program6.html">6.Armstrong Number (Python)</a></li>
+    <li><a href="program7.html">7.Swap Two Numbers (C)</a></li>
+    <li><a href="program8.html">8.Check Leap Year (Python)</a></li>
+    <li><a href="program9.html">9.GCD of Two Numbers (C)</a></li>
+    <li><a href="program10.html">10.LCM of Two Numbers (Python)</a></li>
+    <li><a href="program11.html">11.Count Vowels in String (C)</a></li>
+    <li><a href="program12.html">12.Reverse a String (Python)</a></li>
+    <li><a href="program13.html">13.Linear Search in Array (C)</a></li>
+    <li><a href="program14.html">14.Bubble Sort List (Python)</a></li>
+    <li><a href="program15.html">15.Matrix Addition (C)</a></li>
+    <li><a href="program16.html">16.Check Anagram Strings (Python)</a></li>
+    <li><a href="program17.html">17.Count Words in Sentence (C)</a></li>
+    <li><a href="program18.html">18.Find Second Largest Number (Python)</a></li>
+    <li><a href="program19.html">19.Check Perfect Number (C)</a></li>
+    <li><a href="program20.html">20.Decimal to Binary Conversion (Python)</a></li>
+    <li><a href="program21.html">21.Binary to Decimal Conversion (C)</a></li>
+    <li><a href="program22.html">22.Sum of Array Elements (Python)</a></li>
+    <li><a href="program23.html">23.Find Largest Element in Array (C)</a></li>
+    <li><a href="program24.html">24.Count Frequency of Elements (Python)</a></li>
+    <li><a href="program25.html">25.Matrix Multiplication (C)</a></li>
+    <li><a href="program26.html">26.Check Pangram String (Python)</a></li>
+    <li><a href="program27.html">27.String Length Without strlen (C)</a></li>
+    <li><a href="program28.html">28.Remove Duplicates From List (Python)</a></li>
+    <li><a href="program29.html">29.Power Using Recursion (C)</a></li>
+    <li><a href="program30.html">30.Factorial Using Recursion (Python)</a></li>
+    <li><a href="program31.html">31.Fibonacci Using Recursion (C)</a></li>
+    <li><a href="program32.html">32.Merge Two Sorted Lists (Python)</a></li>
+    <li><a href="program33.html">33.Transpose of a Matrix (C)</a></li>
+    <li><a href="program34.html">34.Count Uppercase and Lowercase (Python)</a></li>
+    <li><a href="program35.html">35.Check Strong Number (C)</a></li>
+    <li><a href="program36.html">36.Find Common Elements in Lists (Python)</a></li>
+    <li><a href="program37.html">37.Sort Array Ascending (C)</a></li>
+    <li><a href="program38.html">38.Check Harshad Number (Python)</a></li>
+    <li><a href="program39.html">39.Count Digits in Number (C)</a></li>
+    <li><a href="program40.html">40.Find ASCII Value of Character (Python)</a></li>
+    <li><a href="program41.html">41.Check Palindrome Number (C)</a></li>
+    <li><a href="program42.html">42.Find Min and Max in List (Python)</a></li>
+    <li><a href="program43.html">43.Check Armstrong Number (C)</a></li>
+    <li><a href="program44.html">44.Count Vowels and Consonants (Python)</a></li>
+    <li><a href="program45.html">45.Print Multiplication Table (C)</a></li>
+    <li><a href="program46.html">46.Check Prime Number (Python)</a></li>
+    <li><a href="program47.html">47.Sum of Digits of Number (C)</a></li>
+    <li><a href="program48.html">48.Reverse a Number (Python)</a></li>
+    <li><a href="program49.html">49.Check Leap Year (C)</a></li>
+    <li><a href="program50.html">50.Factorial of a Number (Python)</a></li>
+    <li><a href="program51.html">51.Fibonacci Series (C)</a></li>
+    <li><a href="program52.html">52.GCD of Two Numbers (Python)</a></li>
+    <li><a href="program53.html">53.Swap Two Numbers Without Temp (C)</a></li>
+    <li><a href="program54.html">54.Check Palindrome String (Python)</a></li>
+    <li><a href="program55.html">55.Check Vowel or Consonant (C)</a></li>
+    <li><a href="program56.html">56.Find Largest of Three Numbers (Python)</a></li>
+    <li><a href="program57.html">57.Simple Interest Calculator (C)</a></li>
+    <li><a href="program58.html">58.Area of Circle (Python)</a></li>
+    <li><a href="program59.html">59.Check Even or Odd (C)</a></li>
+    <li><a href="program60.html">60.Sum of Natural Numbers (Python)</a></li>
+    <li><a href="program61.html">61.ASCII Value of Character (C)</a></li>
+    <li><a href="program62.html">62.Count Digits in Number (Python)</a></li>
+    <li><a href="program63.html">63.Check Positive Negative or Zero (C)</a></li>
+    <li><a href="program64.html">64.Print Multiplication Table (Python)</a></li>
+    <li><a href="program65.html">65.Find Factorial Using Loop (C)</a></li>
+    <li><a href="program66.html">66.Swap Two Numbers (Python)</a></li>
+    <li><a href="program67.html">67.Count Digits in Integer (C)</a></li>
+    <li><a href="program68.html">68.Check Even or Odd (Python)</a></li>
+    <li><a href="program69.html">69.Sum of First N Natural Numbers (C)</a></li>
+    <li><a href="program70.html">70.Find Square Root of Number (Python)</a></li>
+    <li><a href="program71.html">71.Check Armstrong Number (C)</a></li>
+    <li><a href="program72.html">72.Count Vowels in String (Python)</a></li>
+    <li><a href="program73.html">73.Reverse a Number (C)</a></li>
+    <li><a href="program74.html">74.Check Prime Number (Python)</a></li>
+    <li><a href="program75.html">75.Find GCD Using Recursion (C)</a></li>
+    <li><a href="program76.html">76.Find Second Smallest Number (Python)</a></li>
+    <li><a href="program77.html">77.Check Prime Number (C)</a></li>
+    <li><a href="program78.html">78.Sum of Digits of Number (Python)</a></li>
+    <li><a href="program79.html">79.Find Largest of Two Numbers (C)</a></li>
+    <li><a href="program80.html">80.Check Leap Year (Python)</a></li>
+    <li><a href="program81.html">81.Sum of Digits of Integer (C)</a></li>
+    <li><a href="program82.html">82.Find Factorial of Number (Python)</a></li>
+    <li><a href="program83.html">83.Check Palindrome String (C)</a></li>
+    <li><a href="program84.html">84.Print Fibonacci Series (Python)</a></li>
+    <li><a href="program85.html">85.Find Smallest Element in Array (C)</a></li>
+    <li><a href="program86.html">86.Count Words in Sentence (Python)</a></li>
+    <li><a href="program87.html">87.Check Armstrong Integer (C)</a></li>
+    <li><a href="program88.html">88.Check Palindrome Number (Python)</a></li>
+    <li><a href="program89.html">89.Convert Celsius to Fahrenheit (C)</a></li>
+    <li><a href="program90.html">90.Find Largest of Two Numbers (Python)</a></li>
+    <li><a href="program91.html">91.Count Even and Odd in Array (C)</a></li>
+    <li><a href="program92.html">92.Check Positive Negative or Zero (Python)</a></li>
+    <li><a href="program93.html">93.Find Power Without pow() (C)</a></li>
+    <li><a href="program94.html">94.Convert Celsius to Fahrenheit (Python)</a></li>
+    <li><a href="program95.html">95.Check Leap Year Year (C)</a></li>
+    <li><a href="program96.html">96.Find Average of List Elements (Python)</a></li>
+    <li><a href="program97.html">97.Print Alphabet A to Z (C)</a></li>
+    <li><a href="program98.html">98.Check Vowel or Consonant (Python)</a></li>
+    <li><a href="program99.html">99.Calculate Average of Array (C)</a></li>
+    <li><a href="program100.html">100.Print Numbers 1 to N (Python)</a></li>
+    <li><a href="program101.html">101.Check Prime Number in Range (C)</a></li>
+    <li><a href="program102.html">102.Find Cube of a Number (Python)</a></li>
+    <li><a href="program103.html">103.Print Odd Numbers 1 to N (C)</a></li>
+    <li><a href="program104.html">104.Print Even Numbers 1 to N (Python)</a></li>
+    <li><a href="program105.html">105.Find Remainder Without % (C)</a></li>
+    <li><a href="program106.html">106.Check Divisible by 5 and 11 (Python)</a></li>
+    <li><a href="program107.html">107.Print Star Pyramid (C)</a></li>
+    <li><a href="program108.html">108.Print Number Triangle (Python)</a></li>
+    <li><a href="program109.html">109.Sum of Even Numbers 1 to N (C)</a></li>
+    <li><a href="program110.html">110.Sum of Odd Numbers 1 to N (Python)</a></li>
+    <li><a href="program111.html">111.Copy One Array to Another (C)</a></li>
+    <li><a href="program112.html">112.Reverse a List Without reverse() (Python)</a></li>
+    <li><a href="program113.html">113.Search Element in Array (C)</a></li>
+    <li><a href="program114.html">114.Count Occurrences in List (Python)</a></li>
+    <li><a href="program115.html">115.Print Diagonal Elements of Matrix (C)</a></li>
+    <li><a href="program116.html">116.Check All Elements Unique (Python)</a></li>
+    <li><a href="program117.html">117.Convert String to Uppercase (C)</a></li>
+    <li><a href="program118.html">118.Remove Spaces From String (Python)</a></li>
+    <li><a href="program119.html">119.Find Sum Using Pointer (C)</a></li>
+    <li><a href="program120.html">120.Find Maximum Using Function (Python)</a></li>
+    <li><a href="program121.html">121.Check Armstrong Number in Range (C)</a></li>
+    <li><a href="program122.html">122.Find Minimum Using Function (Python)</a></li>
+    <li><a href="program123.html">123.Count Consonants in String (C)</a></li>
+    <li><a href="program124.html">124.Check Perfect Square (Python)</a></li>
+    <li><a href="program125.html">125.Find Largest Element Using Pointer (C)</a></li>
+    <li><a href="program126.html">126.Count Digits and Letters (Python)</a></li>
+    <li><a href="program127.html">127.Print Reverse Number 10 to 1 (C)</a></li>
+    <li><a href="program128.html">128.Find Sum of Squares (Python)</a></li>
+    <li><a href="program129.html">129.Check Divisible by 3 and 7 (C)</a></li>
+    <li><a href="program130.html">130.Print Star Square Pattern (Python)</a></li>
+    <li><a href="program131.html">131.Find Area of Rectangle (C)</a></li>
+    <li><a href="program132.html">132.Check Palindrome Ignore Case (Python)</a></li>
+    <li><a href="program133.html">133.Print Multiples of 5 Up to N (C)</a></li>
+    <li><a href="program134.html">134.Find Second Largest Without Sort (Python)</a></li>
+    <li><a href="program135.html">135.Swap Two Numbers Using Pointer (C)</a></li>
+    <li><a href="program136.html">136.Count Even Numbers in List (Python)</a></li>
+    <li><a href="program137.html">137.Find Perimeter of Square (C)</a></li>
+    <li><a href="program138.html">138.Check Prime Between Two Numbers (Python)</a></li>
+    <li><a href="program139.html">139.Count Lines or Newlines in Input (C)</a></li>
+    <li><a href="program140.html">140.Find Product of List Elements (Python)</a></li>
+        <li><a href="program10000.html">...</a></li>
+    <li><a href="program10000.html">10000.Complete Code Collection (C &amp; Python)</a></li>
+  </ul>
+
+  <p id="noResults" style="display: none; color: #64748b;">No matching programs found.</p>
+
+  <script>
+    function filterPrograms() {
+      var input = document.getElementById("searchBox").value.toLowerCase();
+      var items = document.querySelectorAll("ul li");
+      var visibleCount = 0;
+
+      for (var i = 0; i < items.length; i++) {
+        var text = items[i].textContent.toLowerCase();
+        if (text.indexOf(input) > -1) {
+          items[i].style.display = "";
+          visibleCount++;
+        } else {
+          items[i].style.display = "none";
+        }
+      }
+
+      var noResults = document.getElementById("noResults");
+      noResults.style.display = (visibleCount === 0) ? "block" : "none";
+    }
+
+    function filterByLang(lang) {
+      document.getElementById("searchBox").value = lang;
+      filterPrograms();
+    }
+  </script>
+
+</body>
+</html>

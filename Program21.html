@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 21 - Binary to Decimal Conversion (C)</title>
+</head>
+<body>
+
+  <h1>21.Binary to Decimal Conversion (C)</h1>
+  <p>Simple C Program to convert a binary number into its decimal equivalent.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+int main() {
+    long long binary;
+    int decimal = 0, base = 1, rem;
+
+    printf("Enter a binary number: ");
+    scanf("%lld", &amp;binary);
+
+    while (binary &gt; 0) {
+        rem = binary % 10;
+        decimal += rem * base;
+        binary /= 10;
+        base *= 2;
+    }
+
+    printf("Decimal = %d\n", decimal);
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter a binary number: 1101
+Decimal = 13</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

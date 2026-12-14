@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 69 - Sum of First N Natural Numbers (C)</title>
+</head>
+<body>
+
+  <h1>69.Sum of First N Natural Numbers (C)</h1>
+  <p>Simple C Program to calculate the sum of the first n natural numbers.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+int main() {
+    int n, sum = 0;
+
+    printf("Enter a positive integer n: ");
+    scanf("%d", &amp;n);
+
+    if (n &lt;= 0) {
+        printf("Please enter a positive integer.\n");
+    } else {
+        for (int i = 1; i &lt;= n; i++) {
+            sum += i;
+        }
+        printf("Sum = %d\n", sum);
+    }
+
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter a positive integer n: 8
+Sum = 36</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

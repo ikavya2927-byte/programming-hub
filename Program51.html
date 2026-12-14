@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 51 - Fibonacci Series (C)</title>
+</head>
+<body>
+
+  <h1>51.Fibonacci Series (C)</h1>
+  <p>Simple C Program to print the Fibonacci series up to n terms.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+int main() {
+    int n, a = 0, b = 1, next;
+
+    printf("Enter number of terms: ");
+    scanf("%d", &amp;n);
+
+    for (int i = 1; i &lt;= n; i++) {
+        printf("%d ", a);
+        next = a + b;
+        a = b;
+        b = next;
+    }
+    printf("\n");
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter number of terms: 7
+0 1 1 2 3 5 8</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

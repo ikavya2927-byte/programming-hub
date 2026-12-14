@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 87 - Check Armstrong Integer (C)</title>
+</head>
+<body>
+
+  <h1>87.Check Armstrong Integer (C)</h1>
+  <p>Simple C Program to check whether a positive integer is an Armstrong number.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+int powInt(int base, int exp) {
+    int r = 1;
+    for (int i = 0; i &lt; exp; i++) {
+        r *= base;
+    }
+    return r;
+}
+
+int main() {
+    int n, temp, count = 0, rem, sum = 0;
+
+    printf("Enter a positive integer: ");
+    scanf("%d", &amp;n);
+
+    temp = n;
+    while (temp &gt; 0) {
+        count++;
+        temp /= 10;
+    }
+
+    temp = n;
+    while (temp &gt; 0) {
+        rem = temp % 10;
+        sum += powInt(rem, count);
+        temp /= 10;
+    }
+
+    if (n &gt; 0 &amp;&amp; sum == n) {
+        printf("%d is an Armstrong Number\n", n);
+    } else {
+        printf("%d is not an Armstrong Number\n", n);
+    }
+
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter a positive integer: 371
+371 is an Armstrong Number</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

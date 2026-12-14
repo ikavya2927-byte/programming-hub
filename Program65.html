@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 65 - Find Factorial Using Loop (C)</title>
+</head>
+<body>
+
+  <h1>65.Find Factorial Using Loop (C)</h1>
+  <p>Simple C Program to compute the factorial of a non-negative integer using a loop.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+int main() {
+    int n;
+    unsigned long long fact = 1;
+
+    printf("Enter a non-negative integer: ");
+    scanf("%d", &amp;n);
+
+    if (n &lt; 0) {
+        printf("Factorial is not defined for negative numbers.\n");
+    } else {
+        for (int i = 1; i &lt;= n; i++) {
+            fact *= i;
+        }
+        printf("Factorial of %d = %llu\n", n, fact);
+    }
+
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter a non-negative integer: 5
+Factorial of 5 = 120</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

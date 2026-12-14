@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 75 - Find GCD Using Recursion (C)</title>
+</head>
+<body>
+
+  <h1>75.Find GCD Using Recursion (C)</h1>
+  <p>Simple C Program to find the GCD of two integers using recursion.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+int gcd(int a, int b) {
+    if (b == 0) {
+        return a &lt; 0 ? -a : a;
+    }
+    return gcd(b, a % b);
+}
+
+int main() {
+    int a, b;
+
+    printf("Enter two numbers: ");
+    scanf("%d %d", &amp;a, &amp;b);
+
+    printf("GCD = %d\n", gcd(a, b));
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter two numbers: 48 18
+GCD = 6</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 9 - GCD of Two Numbers (C)</title>
+</head>
+<body>
+
+  <h1>9.GCD of Two Numbers (C)</h1>
+  <p>Simple C Program to find the Greatest Common Divisor (GCD) of two integers.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+int main() {
+    int a, b, temp;
+
+    printf("Enter two numbers: ");
+    scanf("%d %d", &amp;a, &amp;b);
+
+    while (b != 0) {
+        temp = b;
+        b = a % b;
+        a = temp;
+    }
+
+    printf("GCD = %d\n", a);
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter two numbers: 24 36
+GCD = 12</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>

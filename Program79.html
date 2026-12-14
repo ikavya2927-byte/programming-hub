@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 79 - Find Largest of Two Numbers (C)</title>
+</head>
+<body>
+
+  <h1>79.Find Largest of Two Numbers (C)</h1>
+  <p>Simple C Program to find the larger of two numbers.</p>
+
+  <h2>Code:</h2>
+  <pre>#include &lt;stdio.h&gt;
+
+int main() {
+    double a, b;
+
+    printf("Enter two numbers: ");
+    scanf("%lf %lf", &amp;a, &amp;b);
+
+    if (a &gt; b) {
+        printf("%.2lf is larger\n", a);
+    } else if (b &gt; a) {
+        printf("%.2lf is larger\n", b);
+    } else {
+        printf("Both numbers are equal\n");
+    }
+
+    return 0;
+}</pre>
+
+  <h2>Output:</h2>
+  <pre>Enter two numbers: 42 19
+42.00 is larger</pre>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+</body>
+</html>
