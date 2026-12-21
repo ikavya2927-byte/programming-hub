@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 144 - Find Intersection of Two Lists (Python)</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      max-width: 840px;
+      margin: 24px auto;
+      padding: 0 16px 40px;
+      background-color: #f8fafc;
+      color: #0f172a;
+      line-height: 1.6;
+    }
+    a.back-link {
+      display: inline-block;
+      margin-bottom: 14px;
+      color: #1d4ed8;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    a.back-link:hover {
+      text-decoration: underline;
+    }
+    pre {
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 16px;
+      border-radius: 8px;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+  <a class="back-link" href="index.html">&larr; Back to Programming Hub</a>
+  <h1>144. Find Intersection of Two Lists (Python)</h1>
+  <p>Reads two lists of integers and prints the unique elements common to both lists, preserving order from the first list.</p>
+
+  <pre><code>def list_intersection(list1, list2):
+    set2 = set(list2)
+    seen = set()
+    result = []
+    for item in list1:
+        if item in set2 and item not in seen:
+            result.append(item)
+            seen.add(item)
+    return result
+
+a = list(map(int, input("Enter first list of numbers: ").split()))
+b = list(map(int, input("Enter second list of numbers: ").split()))
+
+common = list_intersection(a, b)
+print("Intersection:", common)
+</code></pre>
+</body>
+</html>

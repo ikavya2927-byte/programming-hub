@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 150 - Convert Key-Value Pairs to Dictionary (Python)</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      max-width: 840px;
+      margin: 24px auto;
+      padding: 0 16px 40px;
+      background-color: #f8fafc;
+      color: #0f172a;
+      line-height: 1.6;
+    }
+    a.back-link {
+      display: inline-block;
+      margin-bottom: 14px;
+      color: #1d4ed8;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    a.back-link:hover {
+      text-decoration: underline;
+    }
+    pre {
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 16px;
+      border-radius: 8px;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+  <a class="back-link" href="index.html">&larr; Back to Programming Hub</a>
+  <h1>150. Convert Key-Value Pairs to Dictionary (Python)</h1>
+  <p>Reads two lists—keys and values—and combines them into a Python dictionary.</p>
+
+  <pre><code>keys = input("Enter keys separated by spaces: ").split()
+values = input("Enter values separated by spaces: ").split()
+
+if len(keys) != len(values):
+    print("Error: Number of keys and values must match.")
+else:
+    result = dict(zip(keys, values))
+    print("Resulting dictionary:", result)
+</code></pre>
+</body>
+</html>

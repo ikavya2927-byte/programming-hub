@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 148 - Count Frequency of Words (Python)</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      max-width: 840px;
+      margin: 24px auto;
+      padding: 0 16px 40px;
+      background-color: #f8fafc;
+      color: #0f172a;
+      line-height: 1.6;
+    }
+    a.back-link {
+      display: inline-block;
+      margin-bottom: 14px;
+      color: #1d4ed8;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    a.back-link:hover {
+      text-decoration: underline;
+    }
+    pre {
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 16px;
+      border-radius: 8px;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+  <a class="back-link" href="index.html">&larr; Back to Programming Hub</a>
+  <h1>148. Count Frequency of Words (Python)</h1>
+  <p>Reads a sentence and counts how many times each word appears (case-insensitive).</p>
+
+  <pre><code>def word_frequency(text):
+    words = text.lower().split()
+    counts = {}
+    for word in words:
+        word = word.strip(".,!?;:\"'()")
+        if word:
+            counts[word] = counts.get(word, 0) + 1
+    return counts
+
+sentence = input("Enter a sentence: ")
+frequencies = word_frequency(sentence)
+
+print("\nWord frequencies:")
+for word, count in frequencies.items():
+    print(f"{word}: {count}")
+</code></pre>
+</body>
+</html>

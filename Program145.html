@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 145 - Sum of Diagonal Elements of a Matrix (C)</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      max-width: 840px;
+      margin: 24px auto;
+      padding: 0 16px 40px;
+      background-color: #f8fafc;
+      color: #0f172a;
+      line-height: 1.6;
+    }
+    a.back-link {
+      display: inline-block;
+      margin-bottom: 14px;
+      color: #1d4ed8;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    a.back-link:hover {
+      text-decoration: underline;
+    }
+    pre {
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 16px;
+      border-radius: 8px;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+  <a class="back-link" href="index.html">&larr; Back to Programming Hub</a>
+  <h1>145. Sum of Diagonal Elements of a Matrix (C)</h1>
+  <p>Reads a square matrix and computes the sum of its main diagonal elements and secondary diagonal elements.</p>
+
+  <pre><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    int n;
+    int matrix[10][10];
+    int mainSum = 0;
+    int secondarySum = 0;
+
+    printf("Enter size of square matrix (max 10): ");
+    scanf("%d", &amp;n);
+
+    printf("Enter elements of the %dx%d matrix:\n", n, n);
+    for (int i = 0; i &lt; n; i++) {
+        for (int j = 0; j &lt; n; j++) {
+            scanf("%d", &amp;matrix[i][j]);
+        }
+    }
+
+    for (int i = 0; i &lt; n; i++) {
+        mainSum += matrix[i][i];
+        secondarySum += matrix[i][n - 1 - i];
+    }
+
+    printf("\nSum of main diagonal: %d\n", mainSum);
+    printf("Sum of secondary diagonal: %d\n", secondarySum);
+
+    return 0;
+}
+</code></pre>
+</body>
+</html>

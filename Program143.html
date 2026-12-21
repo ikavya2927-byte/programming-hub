@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 143 - Check if Two Matrices Are Identical (C)</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      max-width: 840px;
+      margin: 24px auto;
+      padding: 0 16px 40px;
+      background-color: #f8fafc;
+      color: #0f172a;
+      line-height: 1.6;
+    }
+    a.back-link {
+      display: inline-block;
+      margin-bottom: 14px;
+      color: #1d4ed8;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    a.back-link:hover {
+      text-decoration: underline;
+    }
+    pre {
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 16px;
+      border-radius: 8px;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+  <a class="back-link" href="index.html">&larr; Back to Programming Hub</a>
+  <h1>143. Check if Two Matrices Are Identical (C)</h1>
+  <p>Reads two matrices of the same dimensions and checks whether every corresponding element matches.</p>
+
+  <pre><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    int rows, cols;
+    int a[10][10], b[10][10];
+    int identical = 1;
+
+    printf("Enter number of rows and columns (max 10x10): ");
+    scanf("%d %d", &amp;rows, &amp;cols);
+
+    printf("Enter elements of Matrix A:\n");
+    for (int i = 0; i &lt; rows; i++) {
+        for (int j = 0; j &lt; cols; j++) {
+            scanf("%d", &amp;a[i][j]);
+        }
+    }
+
+    printf("Enter elements of Matrix B:\n");
+    for (int i = 0; i &lt; rows; i++) {
+        for (int j = 0; j &lt; cols; j++) {
+            scanf("%d", &amp;b[i][j]);
+        }
+    }
+
+    for (int i = 0; i &lt; rows; i++) {
+        for (int j = 0; j &lt; cols; j++) {
+            if (a[i][j] != b[i][j]) {
+                identical = 0;
+                break;
+            }
+        }
+        if (!identical) {
+            break;
+        }
+    }
+
+    if (identical) {
+        printf("\nThe matrices are identical.\n");
+    } else {
+        printf("\nThe matrices are NOT identical.\n");
+    }
+
+    return 0;
+}
+</code></pre>
+</body>
+</html>

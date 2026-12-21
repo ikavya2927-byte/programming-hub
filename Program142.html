@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Program 142 - Rotate a List Left by K Positions (Python)</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      max-width: 840px;
+      margin: 24px auto;
+      padding: 0 16px 40px;
+      background-color: #f8fafc;
+      color: #0f172a;
+      line-height: 1.6;
+    }
+    a.back-link {
+      display: inline-block;
+      margin-bottom: 14px;
+      color: #1d4ed8;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    a.back-link:hover {
+      text-decoration: underline;
+    }
+    pre {
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 16px;
+      border-radius: 8px;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+  <a class="back-link" href="index.html">&larr; Back to Programming Hub</a>
+  <h1>142. Rotate a List Left by K Positions (Python)</h1>
+  <p>Reads a list of integers and shifts its elements to the left by <code>k</code> positions.</p>
+
+  <pre><code>def rotate_left(items, k):
+    if not items:
+        return items
+    k = k % len(items)
+    return items[k:] + items[:k]
+
+nums = list(map(int, input("Enter numbers separated by spaces: ").split()))
+k = int(input("Enter positions to rotate left (k): "))
+
+rotated = rotate_left(nums, k)
+print("Rotated list:", rotated)
+</code></pre>
+</body>
+</html>
