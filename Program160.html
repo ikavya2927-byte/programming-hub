@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Program 160 - Find Duplicate Elements</title>
+</head>
+<body>
+
+<h2>160. Find Duplicate Elements in List (Python)</h2>
+
+<h3>Program:</h3>
+
+<pre>
+numbers = [10, 20, 30, 20, 40, 10, 50, 30]
+
+duplicates = []
+
+for num in numbers:
+    if numbers.count(num) > 1 and num not in duplicates:
+        duplicates.append(num)
+
+print("Original List:", numbers)
+print("Duplicate Elements:", duplicates)
+</pre>
+
+<h3>Output:</h3>
+
+<pre>
+Original List: [10, 20, 30, 20, 40, 10, 50, 30]
+Duplicate Elements: [10, 20, 30]
+</pre>
+
+</body>
+</html>

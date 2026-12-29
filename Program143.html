@@ -35,54 +35,64 @@
   </style>
 </head>
 <body>
+
   <a class="back-link" href="index.html">&larr; Back to Programming Hub</a>
+
   <h1>143. Check if Two Matrices Are Identical (C)</h1>
-  <p>Reads two matrices of the same dimensions and checks whether every corresponding element matches.</p>
+
+  <p>Checks whether two matrices contain the same elements in the same positions.</p>
+
+  <h2>Program:</h2>
 
   <pre><code>#include &lt;stdio.h&gt;
 
 int main(void) {
-    int rows, cols;
-    int a[10][10], b[10][10];
-    int identical = 1;
+    int a[2][2], b[2][2];
+    int i, j, flag = 1;
 
-    printf("Enter number of rows and columns (max 10x10): ");
-    scanf("%d %d", &amp;rows, &amp;cols);
+    printf("Enter first matrix:\n");
 
-    printf("Enter elements of Matrix A:\n");
-    for (int i = 0; i &lt; rows; i++) {
-        for (int j = 0; j &lt; cols; j++) {
+    for(i = 0; i &lt; 2; i++) {
+        for(j = 0; j &lt; 2; j++) {
             scanf("%d", &amp;a[i][j]);
         }
     }
 
-    printf("Enter elements of Matrix B:\n");
-    for (int i = 0; i &lt; rows; i++) {
-        for (int j = 0; j &lt; cols; j++) {
+    printf("Enter second matrix:\n");
+
+    for(i = 0; i &lt; 2; i++) {
+        for(j = 0; j &lt; 2; j++) {
             scanf("%d", &amp;b[i][j]);
         }
     }
 
-    for (int i = 0; i &lt; rows; i++) {
-        for (int j = 0; j &lt; cols; j++) {
-            if (a[i][j] != b[i][j]) {
-                identical = 0;
-                break;
+    for(i = 0; i &lt; 2; i++) {
+        for(j = 0; j &lt; 2; j++) {
+            if(a[i][j] != b[i][j]) {
+                flag = 0;
             }
-        }
-        if (!identical) {
-            break;
         }
     }
 
-    if (identical) {
-        printf("\nThe matrices are identical.\n");
+    if(flag == 1) {
+        printf("Matrices are identical.");
     } else {
-        printf("\nThe matrices are NOT identical.\n");
+        printf("Matrices are not identical.");
     }
 
     return 0;
 }
 </code></pre>
+
+  <h2>Output:</h2>
+
+  <pre><code>Enter first matrix:
+1 2
+3 4
+Enter second matrix:
+1 2
+3 4
+Matrices are identical.</code></pre>
+
 </body>
 </html>

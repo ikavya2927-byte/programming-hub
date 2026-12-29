@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Program 157 - Binary to Octal</title>
+</head>
+<body>
+
+<h2>157. Convert Binary to Octal (C)</h2>
+
+<h3>Program:</h3>
+
+<pre>
+#include <stdio.h>
+
+int main() {
+    long long binary;
+    int decimal = 0, base = 1;
+    int remainder;
+
+    printf("Enter a binary number: ");
+    scanf("%lld", &binary);
+
+    long long temp = binary;
+
+    while (temp > 0) {
+        remainder = temp % 10;
+
+        if (remainder != 0 && remainder != 1) {
+            printf("Invalid Binary Number");
+            return 0;
+        }
+
+        decimal += remainder * base;
+        base *= 2;
+        temp /= 10;
+    }
+
+    int octal[50], i = 0;
+
+    if (decimal == 0) {
+        octal[i++] = 0;
+    }
+
+    while (decimal > 0) {
+        octal[i++] = decimal % 8;
+        decimal /= 8;
+    }
+
+    printf("Octal Number: ");
+
+    for (int j = i - 1; j >= 0; j--) {
+        printf("%d", octal[j]);
+    }
+
+    return 0;
+}
+</pre>
+
+<h3>Output:</h3>
+
+<pre>
+Enter a binary number: 1010
+Octal Number: 12
+</pre>
+
+</body>
+</html>

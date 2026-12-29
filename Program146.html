@@ -35,22 +35,31 @@
   </style>
 </head>
 <body>
+
   <a class="back-link" href="index.html">&larr; Back to Programming Hub</a>
+
   <h1>146. Flatten a Nested List (Python)</h1>
-  <p>Uses recursion to flatten a nested list of arbitrary depth into a single flat list.</p>
 
-  <pre><code>def flatten(nested_list):
-    flat = []
-    for item in nested_list:
-        if isinstance(item, list):
-            flat.extend(flatten(item))
-        else:
-            flat.append(item)
-    return flat
+  <p>Converts a nested list into a single flat list containing all elements.</p>
 
-data = [1, [2, 3], [4, [5, 6]], 7, [[8]]]
-print("Original nested list:", data)
-print("Flattened list:", flatten(data))
+  <h2>Program:</h2>
+
+  <pre><code>nested_list = [[1, 2], [3, 4], [5, 6]]
+
+flat_list = []
+
+for sublist in nested_list:
+    for item in sublist:
+        flat_list.append(item)
+
+print("Nested List:", nested_list)
+print("Flattened List:", flat_list)
 </code></pre>
+
+  <h2>Output:</h2>
+
+  <pre><code>Nested List: [[1, 2], [3, 4], [5, 6]]
+Flattened List: [1, 2, 3, 4, 5, 6]</code></pre>
+
 </body>
 </html>

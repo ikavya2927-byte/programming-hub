@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Program 155 - Find Array Size</title>
+</head>
+<body>
+
+<h2>155. Find Array Size (C)</h2>
+
+<h3>Program:</h3>
+
+<pre>
+#include <stdio.h>
+
+int main() {
+    int arr[] = {10, 20, 30, 40, 50};
+
+    int size = sizeof(arr) / sizeof(arr[0]);
+
+    printf("Array Elements: ");
+
+    for (int i = 0; i < size; i++) {
+        printf("%d ", arr[i]);
+    }
+
+    printf("\nArray Size: %d", size);
+
+    return 0;
+}
+</pre>
+
+<h3>Output:</h3>
+
+<pre>
+Array Elements: 10 20 30 40 50
+Array Size: 5
+</pre>
+
+</body>
+</html>

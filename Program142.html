@@ -35,21 +35,32 @@
   </style>
 </head>
 <body>
+
   <a class="back-link" href="index.html">&larr; Back to Programming Hub</a>
+
   <h1>142. Rotate a List Left by K Positions (Python)</h1>
-  <p>Reads a list of integers and shifts its elements to the left by <code>k</code> positions.</p>
 
-  <pre><code>def rotate_left(items, k):
-    if not items:
-        return items
-    k = k % len(items)
-    return items[k:] + items[:k]
+  <p>Rotates the elements of a list to the left by K positions.</p>
 
-nums = list(map(int, input("Enter numbers separated by spaces: ").split()))
-k = int(input("Enter positions to rotate left (k): "))
+  <h2>Program:</h2>
 
-rotated = rotate_left(nums, k)
-print("Rotated list:", rotated)
+  <pre><code>numbers = [1, 2, 3, 4, 5]
+
+k = 2
+
+k = k % len(numbers)
+
+rotated = numbers[k:] + numbers[:k]
+
+print("Original List:", numbers)
+print("Rotated List:", rotated)
 </code></pre>
+
+  <h2>Output:</h2>
+
+  <pre><code>Original List: [1, 2, 3, 4, 5]
+Rotated List: [3, 4, 5, 1, 2]</code></pre>
+
 </body>
 </html>
+s

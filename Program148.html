@@ -35,25 +35,36 @@
   </style>
 </head>
 <body>
+
   <a class="back-link" href="index.html">&larr; Back to Programming Hub</a>
+
   <h1>148. Count Frequency of Words (Python)</h1>
-  <p>Reads a sentence and counts how many times each word appears (case-insensitive).</p>
 
-  <pre><code>def word_frequency(text):
-    words = text.lower().split()
-    counts = {}
-    for word in words:
-        word = word.strip(".,!?;:\"'()")
-        if word:
-            counts[word] = counts.get(word, 0) + 1
-    return counts
+  <p>Counts how many times each word appears in a given sentence.</p>
 
-sentence = input("Enter a sentence: ")
-frequencies = word_frequency(sentence)
+  <h2>Program:</h2>
 
-print("\nWord frequencies:")
-for word, count in frequencies.items():
-    print(f"{word}: {count}")
+  <pre><code>sentence = "apple banana apple orange banana apple"
+
+words = sentence.split()
+
+frequency = {}
+
+for word in words:
+    frequency[word] = frequency.get(word, 0) + 1
+
+print("Word Frequency:")
+
+for word, count in frequency.items():
+    print(word, "=", count)
 </code></pre>
+
+  <h2>Output:</h2>
+
+  <pre><code>Word Frequency:
+apple = 3
+banana = 2
+orange = 1</code></pre>
+
 </body>
 </html>

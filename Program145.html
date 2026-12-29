@@ -35,38 +35,45 @@
   </style>
 </head>
 <body>
+
   <a class="back-link" href="index.html">&larr; Back to Programming Hub</a>
+
   <h1>145. Sum of Diagonal Elements of a Matrix (C)</h1>
-  <p>Reads a square matrix and computes the sum of its main diagonal elements and secondary diagonal elements.</p>
+
+  <p>Calculates the sum of the main diagonal elements of a 3x3 matrix.</p>
+
+  <h2>Program:</h2>
 
   <pre><code>#include &lt;stdio.h&gt;
 
 int main(void) {
-    int n;
-    int matrix[10][10];
-    int mainSum = 0;
-    int secondarySum = 0;
+    int a[3][3], i, j, sum = 0;
 
-    printf("Enter size of square matrix (max 10): ");
-    scanf("%d", &amp;n);
+    printf("Enter matrix elements:\n");
 
-    printf("Enter elements of the %dx%d matrix:\n", n, n);
-    for (int i = 0; i &lt; n; i++) {
-        for (int j = 0; j &lt; n; j++) {
-            scanf("%d", &amp;matrix[i][j]);
+    for(i = 0; i &lt; 3; i++) {
+        for(j = 0; j &lt; 3; j++) {
+            scanf("%d", &amp;a[i][j]);
         }
     }
 
-    for (int i = 0; i &lt; n; i++) {
-        mainSum += matrix[i][i];
-        secondarySum += matrix[i][n - 1 - i];
+    for(i = 0; i &lt; 3; i++) {
+        sum = sum + a[i][i];
     }
 
-    printf("\nSum of main diagonal: %d\n", mainSum);
-    printf("Sum of secondary diagonal: %d\n", secondarySum);
+    printf("Sum of diagonal elements = %d", sum);
 
     return 0;
 }
 </code></pre>
+
+  <h2>Output:</h2>
+
+  <pre><code>Enter matrix elements:
+1 2 3
+4 5 6
+7 8 9
+Sum of diagonal elements = 15</code></pre>
+
 </body>
 </html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Program 151 - Anagram Number</title>
+</head>
+<body>
+
+<h2>151. Check Anagram Number (C)</h2>
+
+<h3>Program:</h3>
+
+<pre>
+#include <stdio.h>
+
+int main() {
+    int num1, num2;
+    int freq1[10] = {0};
+    int freq2[10] = {0};
+    int flag = 1;
+
+    printf("Enter first number: ");
+    scanf("%d", &num1);
+
+    printf("Enter second number: ");
+    scanf("%d", &num2);
+
+    if (num1 < 0 || num2 < 0) {
+        printf("Please enter positive numbers.");
+        return 0;
+    }
+
+    if (num1 == 0)
+        freq1[0]++;
+
+    if (num2 == 0)
+        freq2[0]++;
+
+    while (num1 > 0) {
+        freq1[num1 % 10]++;
+        num1 /= 10;
+    }
+
+    while (num2 > 0) {
+        freq2[num2 % 10]++;
+        num2 /= 10;
+    }
+
+    for (int i = 0; i < 10; i++) {
+        if (freq1[i] != freq2[i]) {
+            flag = 0;
+            break;
+        }
+    }
+
+    if (flag)
+        printf("Anagram Numbers");
+    else
+        printf("Not Anagram Numbers");
+
+    return 0;
+}
+</pre>
+
+<h3>Output:</h3>
+
+<pre>
+Enter first number: 123
+Enter second number: 321
+Anagram Numbers
+</pre>
+
+</body>
+</html>

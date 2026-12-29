@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Program 152 - Find Median</title>
+</head>
+<body>
+
+<h2>152. Find Median of List (Python)</h2>
+
+<h3>Program:</h3>
+
+<pre>
+numbers = [10, 20, 30, 40, 50]
+
+numbers.sort()
+
+n = len(numbers)
+
+if n % 2 == 0:
+    median = (numbers[n//2 - 1] + numbers[n//2]) / 2
+else:
+    median = numbers[n//2]
+
+print("List:", numbers)
+print("Median:", median)
+</pre>
+
+<h3>Output:</h3>
+
+<pre>
+List: [10, 20, 30, 40, 50]
+Median: 30
+</pre>
+
+</body>
+</html>

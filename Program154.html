@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Program 154 - Remove Punctuation</title>
+</head>
+<body>
+
+<h2>154. Remove Punctuation from String (Python)</h2>
+
+<h3>Program:</h3>
+
+<pre>
+import string
+
+text = "Hello, World! Welcome to Python."
+
+result = ""
+
+for char in text:
+    if char not in string.punctuation:
+        result += char
+
+print("Original String:", text)
+print("After Removing Punctuation:", result)
+</pre>
+
+<h3>Output:</h3>
+
+<pre>
+Original String: Hello, World! Welcome to Python.
+After Removing Punctuation: Hello World Welcome to Python
+</pre>
+
+</body>
+</html>
