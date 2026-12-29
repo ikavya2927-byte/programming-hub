@@ -1,344 +1,293 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link rel="manifest" href="manifest.json">
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" type="image/png" href="icon.png">
-  <link rel="stylesheet" href="style.css">
-  <title>Programming Hub</title>
-  <style>
-    body {
-      font-family: "Segoe UI", Arial, sans-serif;
-      max-width: 840px;
-      margin: 24px auto;
-      padding: 0 16px 40px;
-      background-color: #f8fafc;
-      color: #0f172a;
-      line-height: 1.5;
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dathashree Arts & Sports Club Anodipalla</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    background: #f4f6f9;
+    color: #222;
+}
+
+header {
+    background: linear-gradient(135deg, #102b50, #176b87);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.logo {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    border-radius: 50%;
+    background: white;
+    padding: 5px;
+}
+
+header h1 {
+    margin: 15px 0;
+    font-size: 27px;
+}
+
+.header-gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px auto;
+}
+
+.header-gallery img {
+    width: min(400px, 100%);
+    height: 240px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+nav {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    background: #ffffff22;
+    padding: 10px 15px;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    background: #e9a52b;
+}
+
+section, .content {
+    background: white;
+    margin: 20px auto;
+    padding: 25px;
+    width: 92%;
+    max-width: 1100px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+h2 {
+    color: #145578;
+    margin: 20px 0 12px;
+}
+
+p {
+    margin-bottom: 15px;
+    white-space: pre-line;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+    background: #eee;
+}
+
+.gallery img:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+
+footer {
+    text-align: center;
+    background: #102b50;
+    color: white;
+    padding: 20px;
+    margin-top: 25px;
+}
+
+@media(max-width: 600px) {
+    header h1 {
+        font-size: 21px;
     }
 
-    .header-box {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 6px;
+    section, .content {
+        padding: 16px;
     }
 
-    .header-box img {
-      width: 42px;
-      height: 42px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 1px solid #cbd5e1;
-      background: #ffffff;
+    .gallery img {
+        height: 200px;
     }
-
-    h1 {
-      margin: 0;
-      font-size: 28px;
-      color: #0f172a;
-    }
-
-    .subtitle {
-      margin: 0 0 16px 0;
-      color: #475569;
-      font-size: 15px;
-    }
-
-    #searchBox {
-      width: 100%;
-      padding: 11px 14px;
-      margin-bottom: 14px;
-      font-size: 15px;
-      border: 1px solid #cbd5e1;
-      border-radius: 8px;
-      background-color: #ffffff;
-      color: #0f172a;
-      box-sizing: border-box;
-      outline: none;
-    }
-
-    #searchBox:focus {
-      border-color: #2563eb;
-      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
-    }
-
-    .filter-bar {
-      margin-bottom: 18px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .filter-btn {
-      padding: 7px 16px;
-      font-size: 14px;
-      font-weight: 500;
-      border: 1px solid #cbd5e1;
-      border-radius: 8px;
-      background: #ffffff;
-      color: #1e293b;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-
-    .filter-btn:hover {
-      background: #eff6ff;
-      border-color: #93c5fd;
-    }
-
-    .filter-btn.active {
-      background: #2563eb;
-      color: #ffffff;
-      border-color: #2563eb;
-    }
-
-    ul {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-      display: grid;
-      gap: 8px;
-    }
-
-    ul li {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-radius: 8px;
-      transition: border-color 0.15s ease, transform 0.15s ease;
-    }
-
-    ul li:hover {
-      border-color: #93c5fd;
-      transform: translateY(-1px);
-    }
-
-    ul li a {
-      display: block;
-      padding: 11px 14px;
-      text-decoration: none;
-      color: #1d4ed8;
-      font-weight: 500;
-    }
-
-    ul li a:hover {
-      text-decoration: underline;
-    }
-  </style>
+}
+</style>
 </head>
+
 <body>
 
-  <div class="header-box">
-    <img src="coding-icon.png" alt="Programming Hub Logo">
-    <h1>My Programming App</h1>
-  </div>
-  <p class="subtitle">Graduate Students Easy Coding Programs:</p>
+<header>
+    <img src="C:\Users\Kavya s\Pictures\Club Logo.jpeg" alt="Club Logo" class="logo">
 
-  <input type="text" id="searchBox" placeholder="Search Program..." onkeyup="filterPrograms()">
+    <h1>DATHASHREE ARTS & SPORTS CLUB ANODIPALLA</h1>
 
-  <div class="filter-bar">
-    <button type="button" class="filter-btn active" onclick="filterByLang('', this)">All</button>
-    <button type="button" class="filter-btn" onclick="filterByLang('(C)', this)">C</button>
-    <button type="button" class="filter-btn" onclick="filterByLang('(Python)', this)">Python</button>
-  </div>
+    <div class="header-gallery">
+        <img src="C:\Users\Kavya s\Pictures\Team.jpeg" alt="Club Team">
+        <img src="C:\Users\Kavya s\Pictures\Team1.jpeg" alt="Club Team">
+    </div>
 
-  <ul>
-    <li><a href="Program1.html">1.Hello World Program (C)</a></li>
-    <li><a href="Program2.html">2.Even or Odd Program (Python)</a></li>
-    <li><a href="Program3.html">3.Factorial Program (C)</a></li>
-    <li><a href="Program4.html">4.Fibonacci Series (Python)</a></li>
-    <li><a href="Program5.html">5.Prime Number Check (C)</a></li>
-    <li><a href="Program6.html">6.Armstrong Number (Python)</a></li>
-    <li><a href="Program7.html">7.Swap Two Numbers (C)</a></li>
-    <li><a href="Program8.html">8.Check Leap Year (Python)</a></li>
-    <li><a href="Program9.html">9.GCD of Two Numbers (C)</a></li>
-    <li><a href="Program10.html">10.LCM of Two Numbers (Python)</a></li>
-    <li><a href="Program11.html">11.Count Vowels in String (C)</a></li>
-    <li><a href="Program12.html">12.Reverse a String (Python)</a></li>
-    <li><a href="Program13.html">13.Linear Search in Array (C)</a></li>
-    <li><a href="Program14.html">14.Bubble Sort List (Python)</a></li>
-    <li><a href="Program15.html">15.Matrix Addition (C)</a></li>
-    <li><a href="Program16.html">16.Check Anagram Strings (Python)</a></li>
-    <li><a href="Program17.html">17.Count Words in Sentence (C)</a></li>
-    <li><a href="Program18.html">18.Find Second Largest Number (Python)</a></li>
-    <li><a href="Program19.html">19.Check Perfect Number (C)</a></li>
-    <li><a href="Program20.html">20.Decimal to Binary Conversion (Python)</a></li>
-    <li><a href="Program21.html">21.Binary to Decimal Conversion (C)</a></li>
-    <li><a href="Program22.html">22.Sum of Array Elements (Python)</a></li>
-    <li><a href="Program23.html">23.Find Largest Element in Array (C)</a></li>
-    <li><a href="Program24.html">24.Count Frequency of Elements (Python)</a></li>
-    <li><a href="Program25.html">25.Matrix Multiplication (C)</a></li>
-    <li><a href="Program26.html">26.Check Pangram String (Python)</a></li>
-    <li><a href="Program27.html">27.String Length Without strlen (C)</a></li>
-    <li><a href="Program28.html">28.Remove Duplicates From List (Python)</a></li>
-    <li><a href="Program29.html">29.Power Using Recursion (C)</a></li>
-    <li><a href="Program30.html">30.Factorial Using Recursion (Python)</a></li>
-    <li><a href="Program31.html">31.Fibonacci Using Recursion (C)</a></li>
-    <li><a href="Program32.html">32.Merge Two Sorted Lists (Python)</a></li>
-    <li><a href="Program33.html">33.Transpose of a Matrix (C)</a></li>
-    <li><a href="Program34.html">34.Count Uppercase and Lowercase (Python)</a></li>
-    <li><a href="Program35.html">35.Check Strong Number (C)</a></li>
-    <li><a href="Program36.html">36.Find Common Elements in Lists (Python)</a></li>
-    <li><a href="Program37.html">37.Sort Array Ascending (C)</a></li>
-    <li><a href="Program38.html">38.Check Harshad Number (Python)</a></li>
-    <li><a href="Program39.html">39.Count Digits in Number (C)</a></li>
-    <li><a href="Program40.html">40.Find ASCII Value of Character (Python)</a></li>
-    <li><a href="Program41.html">41.Check Palindrome Number (C)</a></li>
-    <li><a href="Program42.html">42.Find Min and Max in List (Python)</a></li>
-    <li><a href="Program43.html">43.Check Armstrong Number (C)</a></li>
-    <li><a href="Program44.html">44.Count Vowels and Consonants (Python)</a></li>
-    <li><a href="Program45.html">45.Print Multiplication Table (C)</a></li>
-    <li><a href="Program46.html">46.Check Prime Number (Python)</a></li>
-    <li><a href="Program47.html">47.Sum of Digits of Number (C)</a></li>
-    <li><a href="Program48.html">48.Reverse a Number (Python)</a></li>
-    <li><a href="Program49.html">49.Check Leap Year (C)</a></li>
-    <li><a href="Program50.html">50.Factorial of a Number (Python)</a></li>
-    <li><a href="Program51.html">51.Fibonacci Series (C)</a></li>
-    <li><a href="Program52.html">52.GCD of Two Numbers (Python)</a></li>
-    <li><a href="Program53.html">53.Swap Two Numbers Without Temp (C)</a></li>
-    <li><a href="Program54.html">54.Check Palindrome String (Python)</a></li>
-    <li><a href="Program55.html">55.Check Vowel or Consonant (C)</a></li>
-    <li><a href="Program56.html">56.Find Largest of Three Numbers (Python)</a></li>
-    <li><a href="Program57.html">57.Simple Interest Calculator (C)</a></li>
-    <li><a href="Program58.html">58.Area of Circle (Python)</a></li>
-    <li><a href="Program59.html">59.Check Even or Odd (C)</a></li>
-    <li><a href="Program60.html">60.Sum of Natural Numbers (Python)</a></li>
-    <li><a href="Program61.html">61.ASCII Value of Character (C)</a></li>
-    <li><a href="Program62.html">62.Count Digits in Number (Python)</a></li>
-    <li><a href="Program63.html">63.Check Positive Negative or Zero (C)</a></li>
-    <li><a href="Program64.html">64.Print Multiplication Table (Python)</a></li>
-    <li><a href="Program65.html">65.Find Factorial Using Loop (C)</a></li>
-    <li><a href="Program66.html">66.Swap Two Numbers (Python)</a></li>
-    <li><a href="Program67.html">67.Count Digits in Integer (C)</a></li>
-    <li><a href="Program68.html">68.Check Even or Odd (Python)</a></li>
-    <li><a href="Program69.html">69.Sum of First N Natural Numbers (C)</a></li>
-    <li><a href="Program70.html">70.Find Square Root of Number (Python)</a></li>
-    <li><a href="Program71.html">71.Check Armstrong Number (C)</a></li>
-    <li><a href="Program72.html">72.Count Vowels in String (Python)</a></li>
-    <li><a href="Program73.html">73.Reverse a Number (C)</a></li>
-    <li><a href="Program74.html">74.Check Prime Number (Python)</a></li>
-    <li><a href="Program75.html">75.Find GCD Using Recursion (C)</a></li>
-    <li><a href="Program76.html">76.Find Second Smallest Number (Python)</a></li>
-    <li><a href="Program77.html">77.Check Prime Number (C)</a></li>
-    <li><a href="program78.html">78.Sum of Digits of Number (Python)</a></li>
-    <li><a href="Program79.html">79.Find Largest of Two Numbers (C)</a></li>
-    <li><a href="Program80.html">80.Check Leap Year (Python)</a></li>
-    <li><a href="Program81.html">81.Sum of Digits of Integer (C)</a></li>
-    <li><a href="Program82.html">82.Find Factorial of Number (Python)</a></li>
-    <li><a href="Program83.html">83.Check Palindrome String (C)</a></li>
-    <li><a href="Program84.html">84.Print Fibonacci Series (Python)</a></li>
-    <li><a href="Program85.html">85.Find Smallest Element in Array (C)</a></li>
-    <li><a href="Program86.html">86.Count Words in Sentence (Python)</a></li>
-    <li><a href="Program87.html">87.Check Armstrong Integer (C)</a></li>
-    <li><a href="Program88.html">88.Check Palindrome Number (Python)</a></li>
-    <li><a href="Program89.html">89.Convert Celsius to Fahrenheit (C)</a></li>
-    <li><a href="Program90.html">90.Find Largest of Two Numbers (Python)</a></li>
-    <li><a href="Program91.html">91.Count Even and Odd in Array (C)</a></li>
-    <li><a href="Program92.html">92.Check Positive Negative or Zero (Python)</a></li>
-    <li><a href="Program93.html">93.Find Power Without pow() (C)</a></li>
-    <li><a href="Program94.html">94.Convert Celsius to Fahrenheit (Python)</a></li>
-    <li><a href="Program95.html">95.Check Leap Year (C)</a></li>
-    <li><a href="Program96.html">96.Find Average of List Elements (Python)</a></li>
-    <li><a href="Program97.html">97.Print Alphabet A to Z (C)</a></li>
-    <li><a href="Program98.html">98.Check Vowel or Consonant (Python)</a></li>
-    <li><a href="Program99.html">99.Calculate Average of Array (C)</a></li>
-    <li><a href="Program100.html">100.Print Numbers 1 to N (Python)</a></li>
-    <li><a href="Program101.html">101.Check Prime Number in Range (C)</a></li>
-    <li><a href="Program102.html">102.Find Cube of a Number (Python)</a></li>
-    <li><a href="Program103.html">103.Print Odd Numbers 1 to N (C)</a></li>
-    <li><a href="Program104.html">104.Print Even Numbers 1 to N (Python)</a></li>
-    <li><a href="Program105.html">105.Find Remainder Without % (C)</a></li>
-    <li><a href="Program106.html">106.Check Divisible by 5 and 11 (Python)</a></li>
-    <li><a href="Program107.html">107.Print Star Pyramid (C)</a></li>
-    <li><a href="Program108.html">108.Print Number Triangle (Python)</a></li>
-    <li><a href="Program109.html">109.Sum of Even Numbers 1 to N (C)</a></li>
-    <li><a href="Program110.html">110.Sum of Odd Numbers 1 to N (Python)</a></li>
-    <li><a href="Program111.html">111.Copy One Array to Another (C)</a></li>
-    <li><a href="Program112.html">112.Reverse a List Without reverse() (Python)</a></li>
-    <li><a href="Program113.html">113.Search Element in Array (C)</a></li>
-    <li><a href="Program114.html">114.Count Occurrences in List (Python)</a></li>
-    <li><a href="Program115.html">115.Print Diagonal Elements of Matrix (C)</a></li>
-    <li><a href="Program116.html">116.Check All Elements Unique (Python)</a></li>
-    <li><a href="Program117.html">117.Convert String to Uppercase (C)</a></li>
-    <li><a href="Program118.html">118.Remove Spaces From String (Python)</a></li>
-    <li><a href="Program119.html">119.Find Sum Using Pointer (C)</a></li>
-    <li><a href="Program120.html">120.Find Maximum Using Function (Python)</a></li>
-    <li><a href="Program121.html">121.Check Armstrong Number in Range (C)</a></li>
-    <li><a href="Program122.html">122.Find Minimum Using Function (Python)</a></li>
-    <li><a href="Program123.html">123.Count Consonants in String (C)</a></li>
-    <li><a href="Program124.html">124.Check Perfect Square (Python)</a></li>
-    <li><a href="Program125.html">125.Find Largest Element Using Pointer (C)</a></li>
-    <li><a href="Program126.html">126.Count Digits and Letters (Python)</a></li>
-    <li><a href="Program127.html">127.Print Reverse Number 10 to 1 (C)</a></li>
-    <li><a href="Program128.html">128.Find Sum of Squares (Python)</a></li>
-    <li><a href="Program129.html">129.Check Divisible by 3 and 7 (C)</a></li>
-    <li><a href="Program130.html">130.Print Star Square Pattern (Python)</a></li>
-    <li><a href="Program131.html">131.Find Area of Rectangle (C)</a></li>
-    <li><a href="Program132.html">132.Check Palindrome Ignore Case (Python)</a></li>
-    <li><a href="Program133.html">133.Print Multiples of 5 Up to N (C)</a></li>
-    <li><a href="Program134.html">134.Find Second Largest Without Sort (Python)</a></li>
-    <li><a href="Program135.html">135.Swap Two Numbers Using Pointer (C)</a></li>
-    <li><a href="Program136.html">136.Count Even Numbers in List (Python)</a></li>
-    <li><a href="Program137.html">137.Find Perimeter of Square (C)</a></li>
-    <li><a href="Program138.html">138.Check Prime Between Two Numbers (Python)</a></li>
-    <li><a href="Program139.html">139.Count Lines or Newlines in Input (C)</a></li>
-    <li><a href="Program140.html">140.Find Product of List Elements (Python)</a></li>
-    <li><a href="Program141.html">141.Count Frequency of Characters (C)</a></li>
-    <li><a href="Program142.html">142.Rotate a List Left by K Positions (Python)</a></li>
-    <li><a href="Program143.html">143.Check if Two Matrices Are Identical (C)</a></li>
-    <li><a href="Program144.html">144.Find Intersection of Two Lists (Python)</a></li>
-    <li><a href="Program145.html">145.Sum of Diagonal Elements of a Matrix (C)</a></li>
-    <li><a href="Program146.html">146.Flatten a Nested List (Python)</a></li>
-    <li><a href="Program147.html">147.Convert String to Lowercase (C)</a></li>
-    <li><a href="Program148.html">148.Count Frequency of Words (Python)</a></li>
-    <li><a href="Program149.html">149.Reverse an Array In-Place (C)</a></li>
-    <li><a href="Program150.html">150.Convert Key-Value Pairs to Dictionary (Python)</a></li>
-    <li><a href="Program151.html">151. Check Anagram Number (C)</a></li>
-<li><a href="Program152.html">152. Find Median of List (Python)</a></li>
-<li><a href="Program153.html">153. Count Positive and Negative Numbers (C)</a></li>
-<li><a href="Program154.html">154. Remove Punctuation from String (Python)</a></li>
-<li><a href="Program155.html">155. Find Array Size (C)</a></li>
-<li><a href="Program156.html">156. Find Common Characters in Strings (Python)</a></li>
-<li><a href="Program157.html">157. Convert Binary to Octal (C)</a></li>
-<li><a href="Program158.html">158. Find Length of List (Python)</a></li>
-<li><a href="Program159.html">159. Count Even and Odd Digits (C)</a></li>
-<li><a href="Program160.html">160. Find Duplicate Elements in List (Python)</a></li>
-  </ul>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#kerala-utsav">Kerala Utsav</a>
+        <a href="#ganesh-utsav">Ganesh Utsav</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
 
-  <p id="noResults" style="display: none; color: #64748b;">No matching programs found.</p>
+<section id="about">
+<h2>WELCOME TO OUR CLUB</h2>
 
-  <script>
-    function filterPrograms() {
-      var input = document.getElementById("searchBox").value.toLowerCase();
-      var items = document.querySelectorAll("ul li");
-      var visibleCount = 0;
+<p>Not limited to just cricket, be it organisation, service, election, Keralotsavam, or any religious programme in the village, always taking the lead and standing for society — Dathashree Arts & Sports Club, Anodipalla 📈💥.
 
-      for (var i = 0; i < items.length; i++) {
-        var text = items[i].textContent.toLowerCase();
-        if (text.indexOf(input) > -1) {
-          items[i].style.display = "";
-          visibleCount++;
-        } else {
-          items[i].style.display = "none";
-        }
-      }
+Dathashree Arts & Sports Club Anodipalla, popularly known as TEAM DASC, is a local community organisation based in Anodipalla, Puthige, Kasaragod.
 
-      var noResults = document.getElementById("noResults");
-      noResults.style.display = (visibleCount === 0) ? "block" : "none";
-    }
+The club aims to encourage sports, arts, cultural activities, social participation and community development.
 
-    function filterByLang(lang, clickedBtn) {
-      document.querySelectorAll(".filter-btn").forEach(function (btn) {
-        btn.classList.remove("active");
-      });
-      if (clickedBtn) {
-        clickedBtn.classList.add("active");
-      }
-      document.getElementById("searchBox").value = lang;
-      filterPrograms();
-    }
-  </script>
+Year of Establishment: 2002
+Registration Number: 451/2002
+Place of Operation: Anodipalla, Puthige, Kasaragod.</p>
+</section>
+
+<div class="content">
+<h2>OBJECTIVES OF THE CLUB</h2>
+<p>The major objectives of Dathashree Arts & Sports Club Anodipalla are:
+
+• To promote sports and physical fitness.
+• To encourage artistic and cultural activities.
+• To develop leadership and teamwork.
+• To organise community programmes.
+• To encourage women's and youth participation.
+• To promote social harmony and unity.
+• To identify and encourage talented individuals.</p>
+
+<h2>SPORTS ACTIVITIES AND ACHIEVEMENTS</h2>
+<p>Sports development is one of the important activities of the club. TEAM DASC encourages members and local youth to participate in competitions.
+
+Achievement at Keralotsava 2026:
+
+The athletes proudly represented Dathashree Arts & Sports Club Anodipalla and secured the OVERALL RUNNERS-UP TITLE IN SPORTS.
+
+This achievement reflects dedication, hard work and teamwork.</p>
+</div>
+
+<section id="kerala-utsav">
+<h2>KERALOTSAVAM 2026</h2>
+
+<p>ಕೇವಲ ಆಟಕ್ಕೇ ಮಾತ್ರ ಸೀಮಿತವಾಗದೆ ಸಂಘಟನೆಯಾಗಲಿ ಸೇವೆಯಾಗಲಿ ಚುನಾವಣೆಯಾಗಲಿ ಕೇರಳೋತ್ಸವಾಗಲಿ ಊರಿನ ಯಾವುದೇ ಧಾರ್ಮಿಕ ಕಾರ್ಯಕ್ರಮಕ್ಕೆ ಮುಂದಾಳತ್ವವಹಿಸುವ ಸದಾ ಸಮಾಜಕೋಸ್ಕರಯಿರುವ ದತ್ತಶ್ರೀ ಆರ್ಟ್ಸ್ & ಸ್ಪೋರ್ಟ್ಸ್ ಕ್ಲಬ್ ಅನೋಡಿಪಳ್ಳ 📈💥.</p>
+
+<div class="gallery">
+<img src="C:\Users\Kavya s\Pictures\Kerala Utsav .jpeg" alt="Kerala Utsav 1">
+<img src="C:\Users\Kavya s\Pictures\Kerala Utsav 1.jpeg" alt="Kerala Utsav 2">
+<img src="C:\Users\Kavya s\Pictures\Kerala Utsav 2.jpeg" alt="Kerala Utsav 3">
+<img src="C:\Users\Kavya s\Pictures\Kerala Utsav 3.jpeg" alt="Kerala Utsav 4">
+<img src="C:\Users\Kavya s\Pictures\Kerala Utsav 1.jpeg" alt="Kerala Utsav 5">
+</div>
+</section>
+
+<section id="ganesh-utsav">
+<h2>GANESHOTSAVA 2026 – CULTURAL AND COMMUNITY PROGRAMME</h2>
+
+<p>Dathashree Arts & Sports Club Anodipalla organised Ganeshotsava 2026 at Babbaryakallu, Puthige, on 14 September 2026.
+
+The programme included:
+
+• Various sports competitions.
+• Bhajana programme.
+• Nashik Band performance.
+• Kunitha Bhajane programme.
+• Participation of local devotees and residents.
+
+The programme brought residents together through cultural and traditional celebrations.</p>
+
+<div class="gallery">
+<img src="C:\Users\Kavya s\Pictures\Ganesh Utsav1.jpeg" alt="Ganesh Utsav 1">
+<img src="C:\Users\Kavya s\Pictures\Ganesh Utsav2.jpeg" alt="Ganesh Utsav 2">
+<img src="C:\Users\Kavya s\Pictures\Ganesh Utsav3.jpeg" alt="Ganesh Utsav 3">
+<img src="C:\Users\Kavya s\Pictures\Ganesh Utsav4.jpeg" alt="Ganesh Utsav 4">
+<img src="C:\Users\Kavya s\Pictures\Ganesh Utsav5.jpeg" alt="Ganesh Utsav 5">
+<img src="C:\Users\Kavya s\Pictures\Ganesh Utsav6.jpeg" alt="Ganesh Utsav 6">
+<img src="C:\Users\Kavya s\Pictures\Ganesh Utsav7.jpeg" alt="Ganesh Utsav 7">
+</div>
+</section>
+
+<section>
+<h2>CULTURAL AND TRADITIONAL ACTIVITIES</h2>
+<p>The club recognises the importance of preserving local culture, traditions and community values.
+
+Through cultural programmes, the club encourages participation among residents and contributes to preserving local heritage.</p>
+
+<h2>WOMEN'S PARTICIPATION AND DEVELOPMENT</h2>
+<p>Through its Women's Wing initiatives for 2026–2027, the organisation aims to encourage women to participate in club activities, cultural programmes, social initiatives and organisational responsibilities.</p>
+
+<h2>COMMUNITY PARTICIPATION AND SOCIAL RESPONSIBILITY</h2>
+<p>The club aims to encourage cooperation, promote unity, provide opportunities for youth participation, support cultural celebrations and encourage volunteering.</p>
+
+<h2>FUTURE DEVELOPMENT PLANS</h2>
+<p>• Organising more sports competitions.
+• Encouraging talented local athletes.
+• Conducting cultural programmes.
+• Expanding women's participation.
+• Organising youth development programmes.
+• Improving sports facilities.
+• Collaborating with local organisations.</p>
+
+<h2>REQUEST FOR SUPPORT AND COOPERATION</h2>
+<p>Dathashree Arts & Sports Club Anodipalla respectfully submits this activity and achievement report to Puthige Grama Panchayat.
+
+The club requests the Panchayat to recognise and encourage its efforts in promoting sports, cultural activities, youth development and community participation.
+
+We assure the Panchayat that the club will continue working towards the welfare and development of the local community.</p>
+</section>
+
+<section id="contact">
+<h2>CONNECT WITH OUR CLUB</h2>
+
+<p>Facebook:
+<a href="https://www.facebook.com/share/1CwQ7RC4h8/" target="_blank">Open Facebook</a></p>
+
+<p>Instagram:
+<a href="https://www.instagram.com/team._dasc_?lqvp=aGp0dzN6eDExdng4" target="_blank">Open Instagram</a></p>
+
+<h2>CONTACT US</h2>
+
+<p><strong>Address:</strong> Puthige Edanad, Kasaragod, Kerala 671321
+
+<strong>Phone:</strong>
+<a href="tel:+917902279181">+91 79022 79181</a>
+
+<a href="tel:+919995041665">+91 99950 41665</a></p>
+</section>
+
+<footer>
+<p>© 2026 Dathashree Arts & Sports Club Anodipalla</p>
+<p>Unity • Sports • Culture • Community</p>
+</footer>
 
 </body>
 </html>
